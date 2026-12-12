@@ -48,8 +48,8 @@ def _name_html(name):
     out = "".join(f'<span class="lw">{html.escape(p)}</span>' if LAT.fullmatch(p) else html.escape(p) for p in parts)
     return out
 
-def card(d):
-    num = f'<span class="num">{arnum(d["number"])}</span>' if d["number"] else ""
+def card(d, idx):
+    num = f'<span class="num">{arnum(idx)}</span>' 
     alt = f'هوديز كابلز بتصميم {d["name"]} بلون {d["colors"]}'
     h3cls = ' class="en-only"' if not re.search(r"[ء-ي]", d['name']) else ''
     return f"""      <article class="card">
@@ -63,15 +63,17 @@ def card(d):
         <h3{h3cls}>{_name_html(d['name'])}</h3>
         <p class="colors">{html.escape(d['colors'])}</p>
         <div class="acts">
-          <a class="act dl" href="assets/{d['slug']}.jpg" download="{d['file']}" target="_blank" rel="noreferrer"><span class="lg">حمّل صورة التصميم</span><span class="sm">تحميل</span></a>
+          <a class="act dl" href="assets/{d['slug']}.jpg" download="{d['file']}" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
           <a class="act mg" href="{MESSENGER}" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
         </div>
       </article>"""
 
-cards = "\n".join(card(d) for d in designs)
+cards = "\n".join(card(d, i) for i, d in enumerate(designs, 1))
 
 TITLE = "فيلورا | ٧٣ تصميم هودي للثنائيات — القطعتين بـ٩٩٩ جنيه"
 DESC = "شوف كل التصميمات واختار اللي يعجبك. الطلب على ماسنجر."
+
+SCHEMA = '{"@context":"https://schema.org","@type":"Product","name":"هودي فيلورا للثنائيات","image":["https://veloura-hoodies.github.io/collage-v8.jpg"],"description":"هودي للثنائيات بتصميم واحد متطبع على قطعتين، شامل الطباعة. ٧٣ تصميم.","brand":{"@type":"Brand","name":"فيلورا VELOURA"},"offers":{"@type":"Offer","url":"https://veloura-hoodies.github.io/","price":"999","priceCurrency":"EGP","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}}'
 
 HTML = f"""<!doctype html>
 <html lang="ar" dir="rtl">
@@ -97,6 +99,10 @@ HTML = f"""<!doctype html>
 <meta name="twitter:title" content="{TITLE}">
 <meta name="twitter:description" content="{DESC}">
 <meta name="twitter:image" content="https://veloura-hoodies.github.io/collage-v8.jpg">
+<link rel="canonical" href="https://veloura-hoodies.github.io/">
+<link rel="icon" href="favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{SCHEMA}</script>
 <link rel="stylesheet" href="lux.css">
 </head>
 <body>
@@ -112,7 +118,8 @@ HTML = f"""<!doctype html>
     <div class="hero-info">
       <div class="kicker">هوديز كابلز · ٢٠٢٦</div>
       <h1>قطعتين. حكاية واحدة.</h1>
-      <p class="lead">تصميم واحد بيتطبع على قطعتين، واحدة ليك وواحدة للي معاك.</p>
+      <p class="sub">هودي للثنائيات، تصميم واحد على قطعتين</p>
+      <p class="lead">واحدة ليك وواحدة للي معاك.</p>
       <div class="price"><b>٩٩٩ <i>جنيه</i></b><span>قطعتين · شامل الطباعة</span></div>
       <div class="ctas">
         <a class="btn" href="{MESSENGER}" target="_blank" rel="noreferrer">تواصل على ماسنجر</a>
