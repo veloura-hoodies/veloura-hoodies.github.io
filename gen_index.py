@@ -26,7 +26,7 @@ for line in MAP.splitlines():
 COUNT = arnum(len(designs))
 assert len(designs) >= 40, len(designs)
 
-MESSENGER = "https://m.me/100064831899121"
+MESSENGER = "https://m.me/velourahoodies"
 
 from PIL import Image as _Img
 def _dims(slug):

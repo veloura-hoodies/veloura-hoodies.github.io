@@ -12486,7 +12486,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var n83_feather_default = "./assets/PC7L4TLS.webp?v=3";
   var n87_snowflake_default = "./assets/GMKIYIK3.webp?v=3";
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
-  var MESSENGER = "https://m.me/100064831899121";
+  var MESSENGER = "https://m.me/velourahoodies";
   var designs = [
     { name: "\u062F\u0628\u062F\u0648\u0628\u064A\u0646 Better Together", colors: "\u0628\u0646\u064A \u0648\u0643\u0631\u064A\u0645\u064A", photo: bears_default, file: "veloura-bears.jpg", alt: "\u0647\u0648\u062F\u064A\u064A\u0646 \u0628\u0646\u064A \u0648\u0643\u0631\u064A\u0645\u064A \u0639\u0644\u064A\u0647\u0645 \u062F\u0628\u062F\u0648\u0628\u064A\u0646 \u0645\u0627\u0633\u0643\u064A\u0646 \u0642\u0644\u0628 \u0648\u062A\u062D\u062A\u064A\u0647\u0645 better together" },
     { name: "\u062D\u0631\u0648\u0641\u0643\u0645 \u0645\u0639 \u0642\u0644\u0648\u0628", colors: "\u0623\u0633\u0648\u062F \u0648\u0623\u0628\u064A\u0636", photo: am_hearts_default, file: "veloura-am-hearts.jpg", alt: "\u0647\u0648\u062F\u064A\u064A\u0646 \u0623\u0633\u0648\u062F \u0648\u0623\u0628\u064A\u0636 \u0645\u0631\u0635\u0648\u0635\u064A\u0646 \u0639\u0644\u064A\u0647\u0645 \u062D\u0631\u0641\u064A A \u0648 M \u0645\u0639 \u0642\u0644\u0648\u0628" },
