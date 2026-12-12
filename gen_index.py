@@ -119,7 +119,7 @@ HTML = f"""<!doctype html>
       <div class="kicker">هوديز كابلز · ٢٠٢٦</div>
       <h1>قطعتين. حكاية واحدة.</h1>
       <p class="sub">هودي للثنائيات، تصميم واحد على قطعتين</p>
-      <p class="lead">واحدة ليك وواحدة للي معاك.</p>
+      <p class="sub2">اختار رقم التصميم وابعتهولنا على ماسنجر</p>
       <div class="price"><b>٩٩٩ <i>جنيه</i></b><span>قطعتين · شامل الطباعة</span></div>
       <div class="ctas">
         <a class="btn" href="{MESSENGER}" target="_blank" rel="noreferrer">تواصل على ماسنجر</a>
