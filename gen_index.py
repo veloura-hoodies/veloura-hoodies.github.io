@@ -87,8 +87,8 @@ HTML = f"""<!doctype html>
 <meta property="og:title" content="{TITLE}">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="https://veloura-hoodies.github.io/">
-<meta property="og:image" content="https://veloura-hoodies.github.io/collage-v5.png">
-<meta property="og:image:secure_url" content="https://veloura-hoodies.github.io/collage-v5.png">
+<meta property="og:image" content="https://veloura-hoodies.github.io/collage-v6.png">
+<meta property="og:image:secure_url" content="https://veloura-hoodies.github.io/collage-v6.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -96,7 +96,7 @@ HTML = f"""<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{TITLE}">
 <meta name="twitter:description" content="{DESC}">
-<meta name="twitter:image" content="https://veloura-hoodies.github.io/collage-v5.png">
+<meta name="twitter:image" content="https://veloura-hoodies.github.io/collage-v6.png">
 <link rel="stylesheet" href="lux.css">
 </head>
 <body>
@@ -136,11 +136,11 @@ HTML = f"""<!doctype html>
 <footer>
   <div class="rule"></div>
   <p class="ft">فيلورا · VELOURA</p>
-  <p class="ft2">٩٩٩ جنيه للقطعتين · شامل الطباعة · الطلب على ماسنجر</p>
+  <p class="ft2">القطعتين بـ ٩٩٩ جنيه · شامل الطباعة · الطلب على ماسنجر</p>
 </footer>
 
 <div class="sticky">
-  <span>٩٩٩ جنيه للقطعتين</span>
+  <span>القطعتين بـ ٩٩٩ جنيه</span>
   <a href="{MESSENGER}" target="_blank" rel="noreferrer">تواصل على ماسنجر</a>
 </div>
 
