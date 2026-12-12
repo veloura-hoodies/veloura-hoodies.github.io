@@ -87,16 +87,16 @@ HTML = f"""<!doctype html>
 <meta property="og:title" content="{TITLE}">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="https://veloura-hoodies.github.io/">
-<meta property="og:image" content="https://veloura-hoodies.github.io/collage-v6.png">
-<meta property="og:image:secure_url" content="https://veloura-hoodies.github.io/collage-v6.png">
-<meta property="og:image:type" content="image/png">
+<meta property="og:image" content="https://veloura-hoodies.github.io/collage-v8.jpg">
+<meta property="og:image:secure_url" content="https://veloura-hoodies.github.io/collage-v8.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="فيلورا VELOURA - تصميمات هودي الثنائيات">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{TITLE}">
 <meta name="twitter:description" content="{DESC}">
-<meta name="twitter:image" content="https://veloura-hoodies.github.io/collage-v6.png">
+<meta name="twitter:image" content="https://veloura-hoodies.github.io/collage-v8.jpg">
 <link rel="stylesheet" href="lux.css">
 </head>
 <body>
