@@ -9,7 +9,7 @@
 تصميم كلاسيك (بدون رقم) | ولد وبنت Better Together | أسود وأسود | ./assets/5PJXMD3R.jpg | veloura-streetlight.jpg
 تصميم كلاسيك (بدون رقم) | Two Souls One Story | أسود وأزرق | ./assets/S2SWJD5S.jpg | veloura-kiss.jpg
 تصميم كلاسيك (بدون رقم) | أنمي Same Soul | أسود وأبيض | ./assets/ITU3VWT5.jpg | veloura-sunmoon-tags.jpg
-تصميم كلاسيك (بدون رقم) | ليحتضنك بدلًا عني Better Together | أسود وأسود | ./assets/QQCOEJUM.jpg | veloura-skeleton.jpg
+تصميم كلاسيك (بدون رقم) | ليحتضنك بدلًا مني Better Together | أسود وأسود | ./assets/QQCOEJUM.jpg | veloura-skeleton.jpg
 تصميم كلاسيك (بدون رقم) | إيدين ماسكين بعض | أسود وأبيض | ./assets/DHWANZZV.jpg | veloura-animalheads.jpg
 تصميم كلاسيك (بدون رقم) | حرفك مع حبيب على الكم | أسود | ./assets/3XS2GVQK.jpg | veloura-ruffyou.jpg
 تصميم كلاسيك (بدون رقم) | My Heart With You | أسود وأسود | ./assets/DCWS3PDJ.jpg | veloura-kingqueen.jpg
@@ -19,7 +19,7 @@
 تصميم كلاسيك (بدون رقم) | صاروخ وكوكب | كحلي وأسود | ./assets/EOLZ6WJZ.jpg | veloura-twohearts.jpg
 تصميم كلاسيك (بدون رقم) | قلوب بحروفكم | أبيض | ./assets/QPUP3CRP.jpg | veloura-white-hearts-letters.jpg
 تصميم كلاسيك (بدون رقم) | تاج القلب Better Together | أخضر غامق وأخضر فاتح | ./assets/MLD6ZSKS.jpg | veloura-crown-better-together.jpg
-تصميم كلاسيك (بدون رقم) | ليحتضنك بدلًا عني | أسود | ./assets/RX2YZLUU.jpg | veloura-crown-hug.jpg
+تصميم كلاسيك (بدون رقم) | ليحتضنك بدلًا مني | أسود | ./assets/RX2YZLUU.jpg | veloura-crown-hug.jpg
 تصميم كلاسيك (بدون رقم) | قلب مطرز | أبيض وأسود | ./assets/46RJSVOX.jpg | veloura-embroidered-hearts.jpg
 تصميم 2 | مونوجرام حرفكم | أسود وجملي | ./assets/ELC553YS.jpg | veloura-02-monogram.jpg
 تصميم 4 | تيجان ملكية | أسود وعنابي | ./assets/4FLOEEOE.jpg | veloura-04-royal-crowns.jpg
@@ -38,6 +38,40 @@
 تصميم 56 | نجوم الدب الأكبر | كحلي وأبيض | ./assets/45VBJ7HS.jpg | veloura-56-dipper.jpg
 تصميم 73 | شرنقة وفراشة | سماوي وأبيض | ./assets/EPG2IVZQ.jpg | veloura-73-butterfly.jpg
 تصميم 75 | برطمان يراعات | كحلي وكريمي | ./assets/BZ6XDQPI.jpg | veloura-75-fireflies.jpg
-تصميم 76 | شهب في الصحرا البيضا | أسود ورمادي | ./assets/4OQKYKTM.jpg | veloura-76-shootingstars.jpg
+تصميم 76 | شهب في الصحراء البيضاء | أسود ورمادي | ./assets/4OQKYKTM.jpg | veloura-76-shootingstars.jpg
 تصميم 83 | ريشة وعصفورة | بترولي وأبيض | ./assets/PC7L4TLS.jpg | veloura-83-feather.jpg
 تصميم 87 | ندفة تلج وجوانتي | كحلي وأبيض | ./assets/GMKIYIK3.jpg | veloura-87-snowflake.jpg
+
+تصميم كلاسيك (بدون رقم) | شمس وقمر Different Souls | أسود وبيج | ./assets/new01.jpg | veloura-sun-moon.jpg
+تصميم كلاسيك (بدون رقم) | قط وعظمة سمكة | أسود وأبيض | ./assets/new02.jpg | veloura-cat-fishbone.jpg
+تصميم كلاسيك (بدون رقم) | رسومات كارتون | أزرق وأبيض | ./assets/new03.jpg | veloura-cartoon.jpg
+تصميم كلاسيك (بدون رقم) | حروف الحب | أسود وأبيض | ./assets/new04.jpg | veloura-love-letters.jpg
+تصميم كلاسيك (بدون رقم) | دبدوب وقلب | أسود | ./assets/new05.jpg | veloura-teddy-heart.jpg
+تصميم كلاسيك (بدون رقم) | دبدوبين بإيد بعض | بيج | ./assets/new06.jpg | veloura-teddies-hands.jpg
+تصميم كلاسيك (بدون رقم) | توم وجيري | أسود ووردي | ./assets/new07.jpg | veloura-tom-jerry-pink.jpg
+تصميم كلاسيك (بدون رقم) | توم وجيري | أبيض وأسود | ./assets/new08.jpg | veloura-tom-jerry-bw.jpg
+تصميم كلاسيك (بدون رقم) | خط جرافيتي | أسود | ./assets/new09.jpg | veloura-graffiti.jpg
+تصميم كلاسيك (بدون رقم) | حصان وتاريخ | أسود وأبيض | ./assets/new10.jpg | veloura-horse-date.jpg
+تصميم كلاسيك (بدون رقم) | قطط صغيرة | كريمي وكحلي | ./assets/new11.jpg | veloura-kittens.jpg
+تصميم كلاسيك (بدون رقم) | Better Together خطوط | أبيض وأسود | ./assets/new12.jpg | veloura-better-together-lines.jpg
+تصميم كلاسيك (بدون رقم) | مونوجرام W | أسود | ./assets/new13.jpg | veloura-monogram-w.jpg
+تصميم كلاسيك (بدون رقم) | توم وجيري | أصفر خردلي | ./assets/new14.jpg | veloura-tom-jerry-mustard.jpg
+تصميم كلاسيك (بدون رقم) | Fight و Nugget | أسود وأبيض | ./assets/new15.jpg | veloura-fight-nugget.jpg
+تصميم كلاسيك (بدون رقم) | حصان ومونوجرام | أسود وأبيض | ./assets/new16.jpg | veloura-horse-monogram.jpg
+تصميم كلاسيك (بدون رقم) | قطة كيوت | أخضر فاتح وأخضر غامق | ./assets/new17.jpg | veloura-cute-cat.jpg
+تصميم كلاسيك (بدون رقم) | قطتين كيوت | أبيض | ./assets/new18.jpg | veloura-two-cats.jpg
+تصميم كلاسيك (بدون رقم) | أنمي ووردة | أبيض | ./assets/new19.jpg | veloura-anime-rose.jpg
+تصميم كلاسيك (بدون رقم) | كوكب صغير | رمادي وكحلي | ./assets/new20.jpg | veloura-small-planet.jpg
+تصميم كلاسيك (بدون رقم) | مونوجرام V | أبيض وأخضر | ./assets/new21.jpg | veloura-monogram-v.jpg
+تصميم كلاسيك (بدون رقم) | To the Moon and Back | أسود | ./assets/new22.jpg | veloura-moon-back.jpg
+تصميم كلاسيك (بدون رقم) | قلب وانفينيتي | أسود | ./assets/new23.jpg | veloura-infinity-heart.jpg
+تصميم كلاسيك (بدون رقم) | أجنحة ملاك | أسود | ./assets/new24.jpg | veloura-angel-wings.jpg
+تصميم كلاسيك (بدون رقم) | Happy | كريمي وبني | ./assets/new25.jpg | veloura-happy.jpg
+تصميم كلاسيك (بدون رقم) | نسر My Soulmate | أبيض | ./assets/new26.jpg | veloura-eagle-soulmate.jpg
+تصميم كلاسيك (بدون رقم) | خطوط بسيطة | لافندر وأزرق | ./assets/new27.jpg | veloura-line-art.jpg
+تصميم كلاسيك (بدون رقم) | تيجان عنابي | عنابي | ./assets/new28.jpg | veloura-maroon-crowns.jpg
+تصميم كلاسيك (بدون رقم) | Better Half | أسود | ./assets/new29.jpg | veloura-better-half.jpg
+تصميم كلاسيك (بدون رقم) | قطط وقلب | أبيض وأسود | ./assets/new30.jpg | veloura-cats-heart.jpg
+تصميم كلاسيك (بدون رقم) | قلوب حمراء | أبيض وأسود | ./assets/new31.jpg | veloura-red-hearts.jpg
+تصميم كلاسيك (بدون رقم) | أجنحة | بيج وأزرق | ./assets/new32.jpg | veloura-wings.jpg
+تصميم كلاسيك (بدون رقم) | فراشة زرقاء | بيج | ./assets/new33.jpg | veloura-blue-butterfly.jpg
