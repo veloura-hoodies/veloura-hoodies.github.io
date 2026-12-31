@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-build="2026-12-31-drag3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>فيلورا VELOURA | معرض 3D لهوديز الثنائيات — القطعتين بـ ٩٩٩ جنيه</title>
 <meta name="description" content="استكشف ٧٣ تصميم هودي للثنائيات في معرض ثلاثي الأبعاد. القطعتين بـ ٩٩٩ جنيه شامل الطباعة. الطلب عبر ماسنجر.">
 <meta name="theme-color" content="#070709">
+<meta name="build" content="veloura-2026-12-31-drag3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="فيلورا VELOURA">
 <meta property="og:locale" content="ar_EG">
@@ -50,6 +51,7 @@
 
   html {
     scroll-behavior: smooth;
+    overscroll-behavior-x: none;
     background: var(--bg);
     color: var(--text);
     font-family: 'Cairo', system-ui, -apple-system, sans-serif;
@@ -657,6 +659,13 @@
     .card-title { font-size: 0.85rem; }
     .card-actions { grid-template-columns: 1fr; }
   }
+  @media (hover: none) and (pointer: coarse) {
+    .topbar { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(7, 7, 9, 0.96); }
+    .sticky-bar { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(15, 15, 20, 0.97); }
+    .hero-3d-badge { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(10, 10, 14, 0.92); }
+    .badge-num { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(7, 7, 9, 0.9); }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition-duration: 0.001ms !important; animation-duration: 0.001ms !important; }
     .card { opacity: 1 !important; --shift: 0px; }
@@ -970,7 +979,6 @@ document.getElementById("cfNext").addEventListener("click", goNext);
 // Touch / Drag support for Coverflow
 let wasDragged = false;
 let dragActive = false;
-let dragId = null;
 let dragStartX = 0;
 let dragStartY = 0;
 let dragDX = 0;
@@ -979,7 +987,7 @@ let dragLastT = 0;
 let dragV = 0;
 let horizontalIntent = false;
 
-function dragBegin(x, y, id) {
+function dragBegin(x, y) {
   dragActive = true;
   horizontalIntent = false;
   dragDX = 0;
@@ -988,7 +996,7 @@ function dragBegin(x, y, id) {
   dragLastX = x;
   dragLastT = performance.now();
   dragV = 0;
-  dragId = id;
+  lastInteractionAt = performance.now();
   wasDragged = false;
   cfViewport.classList.add("is-dragging");
 }
@@ -1015,7 +1023,7 @@ function dragMove(x, y) {
 function dragEnd() {
   if (!dragActive) return;
   dragActive = false;
-  dragId = null;
+  lastInteractionAt = performance.now();
   cfViewport.classList.remove("is-dragging");
   const total = DESIGNS.length;
   const { stepX } = coverflowMetrics();
@@ -1039,25 +1047,71 @@ function dragEnd() {
   setTimeout(() => { wasDragged = false; }, 80);
 }
 
+// Touch is handled with touch events (the most reliable path inside Android/iOS
+// in-app browsers); the mouse uses pointer events. Only one path runs per gesture.
+const EDGE_DEAD_ZONE = 24; // px at each screen edge left to the system back gesture
+let touchId = null;
+
+cfViewport.addEventListener("touchstart", (e) => {
+  if (e.touches.length !== 1) return;
+  const t = e.touches[0];
+  if (t.clientX < EDGE_DEAD_ZONE || t.clientX > window.innerWidth - EDGE_DEAD_ZONE) return;
+  touchId = t.identifier;
+  dragBegin(t.clientX, t.clientY);
+}, { passive: true });
+
+cfViewport.addEventListener("touchmove", (e) => {
+  if (touchId === null) return;
+  let t = null;
+  for (let i = 0; i < e.touches.length; i++) {
+    if (e.touches[i].identifier === touchId) { t = e.touches[i]; break; }
+  }
+  if (!t) return;
+  dragMove(t.clientX, t.clientY);
+  // once the swipe is horizontal, keep the browser/WebView from taking it as
+  // an overscroll or a back gesture
+  if (horizontalIntent) {
+    if (e.cancelable) e.preventDefault();
+    e.stopPropagation();
+  }
+}, { passive: false });
+
+function endTouch() {
+  if (touchId === null) return;
+  touchId = null;
+  dragEnd();
+}
+cfViewport.addEventListener("touchend", endTouch, { passive: true });
+cfViewport.addEventListener("touchcancel", endTouch, { passive: true });
+
 cfViewport.addEventListener("pointerdown", (e) => {
-  if (e.pointerType === "mouse" && e.button !== 0) return;
-  dragBegin(e.clientX, e.clientY, e.pointerId);
+  if (e.pointerType !== "mouse" || e.button !== 0) return;
+  dragBegin(e.clientX, e.clientY);
   try { cfViewport.setPointerCapture(e.pointerId); } catch (err) {}
 });
 cfViewport.addEventListener("pointermove", (e) => {
-  if (dragActive && e.pointerId === dragId) dragMove(e.clientX, e.clientY);
+  if (dragActive && e.pointerType === "mouse") dragMove(e.clientX, e.clientY);
 }, { passive: true });
 cfViewport.addEventListener("pointerup", (e) => {
-  if (dragActive && e.pointerId === dragId) dragEnd();
+  if (dragActive && e.pointerType === "mouse") dragEnd();
 });
 cfViewport.addEventListener("pointercancel", (e) => {
-  if (dragActive && e.pointerId === dragId) dragEnd();
+  if (dragActive && e.pointerType === "mouse") dragEnd();
 });
-// Once a horizontal drag is recognised, keep the browser from taking the gesture
-// (page-back swipe / horizontal overscroll) so the card follows the finger.
-cfViewport.addEventListener("touchmove", (e) => {
-  if (horizontalIntent && e.cancelable) e.preventDefault();
-}, { passive: false });
+
+// Keep an accidental back gesture from taking the visitor out of the shop:
+// one spare history entry absorbs it while they are interacting with the gallery.
+let lastInteractionAt = 0;
+try {
+  if (history.scrollRestoration) history.scrollRestoration = "manual";
+  history.pushState({ veloura: "gallery" }, "");
+  window.addEventListener("popstate", () => {
+    if (performance.now() - lastInteractionAt < 2500) {
+      try { history.pushState({ veloura: "gallery" }, ""); } catch (err) {}
+    }
+  });
+} catch (err) {}
+
 window.addEventListener("resize", updateCoverflow);
 updateCoverflow();
 
