@@ -290,10 +290,13 @@
     height: 430px;
     perspective: 1400px;
     touch-action: pan-y;
+    overscroll-behavior-x: contain;
     user-select: none;
     cursor: grab;
   }
-  .coverflow-viewport:active { cursor: grabbing; }
+  .coverflow-viewport:active,
+  .coverflow-viewport.is-dragging { cursor: grabbing; }
+  .coverflow-viewport.is-dragging .cf-card { transition: none; }
   .coverflow-track {
     position: relative;
     width: 100%;
@@ -313,7 +316,7 @@
     background: var(--surface);
     border: 1px solid rgba(255,255,255,0.1);
     box-shadow: 0 26px 60px rgba(0,0,0,0.68);
-    transition: transform 0.6s var(--ease), opacity 0.6s var(--ease), border-color 0.4s ease;
+    transition: transform 0.45s var(--ease), opacity 0.45s var(--ease), border-color 0.4s ease;
   }
   .cf-card.active {
     border-color: var(--gold);
@@ -914,13 +917,18 @@ function hydrateCard(el) {
   img.removeAttribute("data-src");
 }
 
-function updateCoverflow() {
-  const total = DESIGNS.length;
+function coverflowMetrics() {
   const isMobile = window.innerWidth < 860;
-  const stepX = isMobile ? 130 : 210;
-  const stepZ = isMobile ? 120 : 180;
+  return { stepX: isMobile ? 130 : 210, stepZ: isMobile ? 120 : 180 };
+}
+
+function layoutCoverflow(animate, offsetX) {
+  const total = DESIGNS.length;
+  const { stepX, stepZ } = coverflowMetrics();
+  const shift = offsetX || 0;
 
   cfNodes.forEach((el, i) => {
+    el.style.transition = animate ? "" : "none";
     let offset = i - activeIndex;
     if (offset > total / 2) offset -= total;
     if (offset < -total / 2) offset += total;
@@ -929,12 +937,12 @@ function updateCoverflow() {
     if (abs > 4) {
       el.style.opacity = "0";
       el.style.pointerEvents = "none";
-      el.style.transform = `translate3d(${offset * stepX}px, 0, -500px) scale(0.5)`;
+      el.style.transform = `translate3d(${offset * stepX + shift}px, 0, -500px) scale(0.5)`;
       el.classList.remove("active");
       return;
     }
 
-    const tx = offset * stepX;
+    const tx = offset * stepX + shift;
     const tz = -abs * stepZ;
     const ry = offset === 0 ? 0 : (offset > 0 ? -34 : 34);
     const scale = offset === 0 ? 1.04 : Math.max(0.7, 1 - abs * 0.12);
@@ -951,6 +959,8 @@ function updateCoverflow() {
   cfCounter.textContent = `${activeIndex + 1} / ${total}`;
 }
 
+const updateCoverflow = () => layoutCoverflow(true, 0);
+
 function goPrev() { activeIndex = (activeIndex - 1 + DESIGNS.length) % DESIGNS.length; updateCoverflow(); }
 function goNext() { activeIndex = (activeIndex + 1) % DESIGNS.length; updateCoverflow(); }
 
@@ -958,19 +968,96 @@ document.getElementById("cfPrev").addEventListener("click", goPrev);
 document.getElementById("cfNext").addEventListener("click", goNext);
 
 // Touch / Drag support for Coverflow
-let startX = null;
 let wasDragged = false;
-cfViewport.addEventListener("pointerdown", (e) => { startX = e.clientX; wasDragged = false; });
+let dragActive = false;
+let dragId = null;
+let dragStartX = 0;
+let dragStartY = 0;
+let dragDX = 0;
+let dragLastX = 0;
+let dragLastT = 0;
+let dragV = 0;
+let horizontalIntent = false;
+
+function dragBegin(x, y, id) {
+  dragActive = true;
+  horizontalIntent = false;
+  dragDX = 0;
+  dragStartX = x;
+  dragStartY = y;
+  dragLastX = x;
+  dragLastT = performance.now();
+  dragV = 0;
+  dragId = id;
+  wasDragged = false;
+  cfViewport.classList.add("is-dragging");
+}
+
+function dragMove(x, y) {
+  if (!dragActive) return;
+  const dx = x - dragStartX;
+  const dy = y - dragStartY;
+  if (!horizontalIntent) {
+    if (Math.abs(dx) < 8) return;
+    if (Math.abs(dy) > Math.abs(dx) * 1.15) return;  // vertical gesture: leave it to the page
+    horizontalIntent = true;
+  }
+  dragDX = dx;
+  const now = performance.now();
+  const dt = now - dragLastT;
+  if (dt > 0) dragV = (x - dragLastX) / dt;
+  dragLastX = x;
+  dragLastT = now;
+  if (Math.abs(dx) > 6) wasDragged = true;
+  layoutCoverflow(false, dragDX);
+}
+
+function dragEnd() {
+  if (!dragActive) return;
+  dragActive = false;
+  dragId = null;
+  cfViewport.classList.remove("is-dragging");
+  const total = DESIGNS.length;
+  const { stepX } = coverflowMetrics();
+  let steps = 0;
+  if (horizontalIntent) {
+    const passed = Math.abs(dragDX) > stepX * 0.28;
+    const flick = Math.abs(dragV) > 0.25 && Math.abs(dragDX) > 14;
+    if (passed || flick) {
+      steps = Math.round(-dragDX / stepX);
+      if (steps === 0) steps = dragDX < 0 ? 1 : -1;
+      steps = Math.max(-2, Math.min(2, steps));
+    }
+  }
+  // re-enable the CSS transition, force a reflow, then move to the snapped position
+  cfNodes.forEach((el) => { el.style.transition = ""; });
+  void cfTrack.offsetWidth;
+  if (steps) activeIndex = (activeIndex + steps + total) % total;
+  dragDX = 0;
+  horizontalIntent = false;
+  layoutCoverflow(true, 0);
+  setTimeout(() => { wasDragged = false; }, 80);
+}
+
+cfViewport.addEventListener("pointerdown", (e) => {
+  if (e.pointerType === "mouse" && e.button !== 0) return;
+  dragBegin(e.clientX, e.clientY, e.pointerId);
+  try { cfViewport.setPointerCapture(e.pointerId); } catch (err) {}
+});
 cfViewport.addEventListener("pointermove", (e) => {
-  if (startX !== null && Math.abs(e.clientX - startX) > 12) wasDragged = true;
+  if (dragActive && e.pointerId === dragId) dragMove(e.clientX, e.clientY);
 }, { passive: true });
 cfViewport.addEventListener("pointerup", (e) => {
-  if (startX === null) return;
-  const dx = e.clientX - startX;
-  if (Math.abs(dx) > 40) { wasDragged = true; dx > 0 ? goPrev() : goNext(); }
-  startX = null;
+  if (dragActive && e.pointerId === dragId) dragEnd();
 });
-cfViewport.addEventListener("pointercancel", () => { startX = null; });
+cfViewport.addEventListener("pointercancel", (e) => {
+  if (dragActive && e.pointerId === dragId) dragEnd();
+});
+// Once a horizontal drag is recognised, keep the browser from taking the gesture
+// (page-back swipe / horizontal overscroll) so the card follows the finger.
+cfViewport.addEventListener("touchmove", (e) => {
+  if (horizontalIntent && e.cancelable) e.preventDefault();
+}, { passive: false });
 window.addEventListener("resize", updateCoverflow);
 updateCoverflow();
 
