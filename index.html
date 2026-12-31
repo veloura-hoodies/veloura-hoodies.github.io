@@ -2,10 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>فيلورا | ٧٣ تصميم هودي للثنائيات — القطعتين بـ٩٩٩ جنيه</title>
-<meta name="description" content="شوف كل التصميمات واختار اللي يعجبك. الطلب على ماسنجر.">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>فيلورا VELOURA | معرض 3D لهوديز الثنائيات — القطعتين بـ ٩٩٩ جنيه</title>
+<meta name="description" content="استكشف ٧٣ تصميم هودي للثنائيات في معرض ثلاثي الأبعاد. القطعتين بـ ٩٩٩ جنيه شامل الطباعة. الطلب عبر ماسنجر.">
+<meta name="theme-color" content="#070709">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="فيلورا VELOURA">
 <meta property="og:locale" content="ar_EG">
@@ -25,1148 +25,1077 @@
 <link rel="canonical" href="https://veloura-hoodies.github.io/">
 <link rel="icon" href="favicon-512.png" sizes="512x512" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"هودي فيلورا للثنائيات","image":["https://veloura-hoodies.github.io/collage-v8.jpg"],"description":"هودي للثنائيات بتصميم واحد متطبع على قطعتين، شامل الطباعة. ٧٣ تصميم.","brand":{"@type":"Brand","name":"فيلورا VELOURA"},"offers":{"@type":"Offer","url":"https://veloura-hoodies.github.io/","price":"999","priceCurrency":"EGP","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}}</script>
-<link rel="stylesheet" href="lux.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"هودي فيلورا للثنائيات","image":["https://veloura-hoodies.github.io/collage-v8.jpg"],"description":"هودي للثنائيات بتصميم واحد متطبع على قطعتين، شامل الطباعة. ٧٣ تصميم.","brand":{"@type":"Brand","name":"فيلورا VELOURA"},"offers":{"@type":"Offer","url":"https://veloura-hoodies.github.io/","price":"999","priceCurrency":"EGP","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}}
+</script>
+<style>
+  :root {
+    --bg: #070709;
+    --surface: #111115;
+    --surface-2: #18181f;
+    --gold: #d4af6a;
+    --gold-soft: rgba(212, 175, 106, 0.16);
+    --gold-border: rgba(212, 175, 106, 0.28);
+    --text: #f5f2eb;
+    --muted: #9e9a90;
+    --border: rgba(255, 255, 255, 0.08);
+    --radius: 20px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 106, 0.11), transparent 65%),
+      radial-gradient(ellipse 60% 40% at 90% 30%, rgba(120, 80, 140, 0.05), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding-bottom: 92px;
+  }
+
+  /* Header */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    background: rgba(7, 7, 9, 0.78);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .brand-en {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: var(--gold);
+  }
+  .brand-ar {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .top-price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-border);
+    color: var(--gold);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  /* Hero */
+  .hero {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 40px 20px 28px;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 36px;
+    align-items: center;
+  }
+  .kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--gold);
+    letter-spacing: 0.06em;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .kicker::before {
+    content: "";
+    width: 24px;
+    height: 1px;
+    background: var(--gold);
+  }
+  .hero h1 {
+    font-size: clamp(2.1rem, 4.8vw, 3.6rem);
+    line-height: 1.18;
+    font-weight: 800;
+    margin-bottom: 14px;
+    background: linear-gradient(135deg, #fff 0%, #e7d4ab 58%, #c9a15a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.75;
+    max-width: 520px;
+    margin-bottom: 24px;
+  }
+  .price-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 22px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, rgba(212,175,106,0.12), rgba(255,255,255,0.03));
+    border: 1px solid var(--gold-border);
+    margin-bottom: 26px;
+  }
+  .price-num {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .price-num small { font-size: 0.95rem; font-weight: 600; margin-right: 4px; color: var(--text); }
+  .price-meta {
+    border-right: 1px solid var(--border);
+    padding-right: 16px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .price-meta strong { color: var(--text); display: block; font-size: 0.92rem; }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: 14px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease);
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #e0bd7b, #c0964e);
+    color: #0b0b0e;
+    box-shadow: 0 12px 30px rgba(212, 175, 106, 0.22);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(212, 175, 106, 0.32); }
+  .btn-ghost {
+    background: rgba(255,255,255,0.04);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,0.08); border-color: var(--gold-border); }
+
+  /* Hero 3D Feature Card */
+  .hero-stage {
+    perspective: 1200px;
+    display: flex;
+    justify-content: center;
+  }
+  .hero-3d {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 4/5;
+    border-radius: 24px;
+    transform-style: preserve-3d;
+    transition: transform 0.18s ease-out;
+    cursor: pointer;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px var(--gold-border);
+    overflow: hidden;
+    background: var(--surface);
+  }
+  .hero-3d img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero-3d-badge {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: rgba(10, 10, 14, 0.78);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.12);
+    transform: translateZ(35px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hero-3d-badge strong { font-size: 0.95rem; }
+  .hero-3d-badge span { font-size: 0.78rem; color: var(--gold); font-weight: 700; }
+
+  /* 3D Coverflow Stage */
+  .stage-section {
+    max-width: 1380px;
+    margin: 26px auto 12px;
+    padding: 28px 0 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .sec-head {
+    max-width: 1320px;
+    margin: 0 auto 20px;
+    padding: 0 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .sec-head h2 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; }
+  .sec-head p { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+
+  .coverflow-viewport {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    perspective: 1400px;
+    touch-action: pan-y;
+    user-select: none;
+    cursor: grab;
+  }
+  .coverflow-viewport:active { cursor: grabbing; }
+  .coverflow-track {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+  }
+  .cf-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 280px;
+    height: 365px;
+    margin-left: -140px;
+    margin-top: -182px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 26px 60px rgba(0,0,0,0.68);
+    transition: transform 0.6s var(--ease), opacity 0.6s var(--ease), border-color 0.4s ease;
+  }
+  .cf-card.active {
+    border-color: var(--gold);
+    box-shadow: 0 32px 75px rgba(0,0,0,0.8), 0 0 32px rgba(212,175,106,0.18);
+  }
+  .cf-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    pointer-events: none;
+  }
+  .cf-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 46px 14px 14px;
+    background: linear-gradient(to top, rgba(7,7,9,0.92), rgba(7,7,9,0.5) 55%, transparent);
+  }
+  .cf-num {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #0b0b0e;
+    background: var(--gold);
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-bottom: 5px;
+  }
+  .cf-title { font-size: 0.98rem; font-weight: 700; color: #fff; line-height: 1.3; }
+  .cf-color { font-size: 0.78rem; color: var(--muted); }
+
+  .stage-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 10px;
+  }
+  .nav-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-size: 1.25rem;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: all 0.25s var(--ease);
+  }
+  .nav-btn:hover { border-color: var(--gold); color: var(--gold); transform: scale(1.06); }
+  .stage-counter {
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-size: 0.88rem;
+    color: var(--muted);
+    min-width: 90px;
+    text-align: center;
+    font-weight: 600;
+  }
+
+  /* Filter & Search Bar */
+  .catalog-section {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 20px 20px 40px;
+  }
+  .controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding: 14px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.025);
+    border: 1px solid var(--border);
+  }
+  .tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .tab {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .tab.active, .tab:hover {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: var(--gold-border);
+  }
+  .search-input {
+    flex: 1;
+    min-width: 210px;
+    max-width: 320px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: rgba(0,0,0,0.35);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--gold); }
+
+  /* 3D Grid Cards */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+    gap: 20px;
+    perspective: 1200px;
+  }
+  .card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transform-style: preserve-3d;
+    opacity: 0;
+    transform: perspective(900px) rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)) translateY(calc(var(--shift, 18px) + var(--ty, 0px)));
+    transition: transform 0.32s var(--ease), opacity 0.5s var(--ease), border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+  .card.in {
+    opacity: 1;
+    --shift: 0px;
+  }
+  .card:hover {
+    border-color: var(--gold-border);
+    box-shadow: 0 22px 48px rgba(0,0,0,0.55);
+  }
+  .card-media {
+    position: relative;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    background: #0c0c10;
+    cursor: zoom-in;
+  }
+  .card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.55s var(--ease);
+  }
+  .card:hover .card-media img { transform: scale(1.045); }
+  .card-glare {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.14), transparent 52%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+  .card:hover .card-glare { opacity: 1; }
+  .badge-num {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(7,7,9,0.82);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--gold-border);
+    color: var(--gold);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+  .card-body {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+  }
+  .card-title { font-size: 0.96rem; font-weight: 700; line-height: 1.4; color: var(--text); }
+  .card-colors { font-size: 0.8rem; color: var(--muted); }
+  .card-actions {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+  }
+  .cbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 12px;
+    border-radius: 11px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+  .cbtn-order {
+    background: linear-gradient(135deg, #e0bd7b, #c0964e);
+    color: #0b0b0e;
+  }
+  .cbtn-order:hover { filter: brightness(1.08); }
+  .cbtn-dl {
+    background: rgba(255,255,255,0.05);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .cbtn-dl:hover { border-color: var(--gold-border); color: var(--gold); }
+
+  /* Lightbox Modal */
+  .modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(5, 5, 7, 0.9);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal.open { display: flex; }
+  .modal-box {
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--gold-border);
+    border-radius: 22px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    box-shadow: 0 36px 90px rgba(0,0,0,0.85);
+  }
+  .modal-img { background: #09090c; display: flex; align-items: center; justify-content: center; }
+  .modal-img img { width: 100%; max-height: 75vh; object-fit: contain; display: block; }
+  .modal-price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .modal-price b { font-size: 1.6rem; font-weight: 800; color: var(--gold); }
+  .modal-price span { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+  .modal-info {
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+  }
+  .modal-close {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.65);
+    border: 1px solid var(--border);
+    color: #fff;
+    font-size: 1.3rem;
+    cursor: pointer;
+    z-index: 2;
+  }
+
+  /* Footer & Sticky CTA */
+  footer {
+    text-align: center;
+    padding: 36px 20px 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  footer strong {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.35rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .sticky-bar {
+    position: fixed;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 60;
+    width: calc(100% - 28px);
+    max-width: 560px;
+    padding: 10px 12px 10px 18px;
+    border-radius: 999px;
+    background: rgba(15, 15, 20, 0.9);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--gold-border);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.65);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-price { font-size: 0.92rem; font-weight: 700; color: var(--text); white-space: nowrap; }
+  .sticky-price b { color: var(--gold); font-size: 1.05rem; }
+  .sticky-bar .btn-primary { padding: 9px 18px; border-radius: 999px; font-size: 0.86rem; white-space: nowrap; flex: 0 0 auto; }
+  @media (max-width: 520px) {
+    .sticky-bar { padding: 8px 10px 8px 12px; gap: 8px; }
+    .sticky-price { font-size: 0.8rem; }
+    .sticky-price b { font-size: 0.92rem; }
+    .sticky-more { display: none; }
+    .sticky-bar .btn-primary { font-size: 0.8rem; padding: 9px 14px; }
+  }
+
+  @media (max-width: 860px) {
+    .topbar-inner { padding: 10px 14px; gap: 8px; }
+    .brand-en { font-size: 1.2rem; letter-spacing: 0.14em; }
+    .brand-ar { font-size: 0.75rem; }
+    .top-price { font-size: 0.74rem; padding: 5px 10px; gap: 4px; }
+    .hero { grid-template-columns: 1fr; padding-top: 24px; text-align: center; }
+    .hero-sub { margin-left: auto; margin-right: auto; }
+    .kicker { justify-content: center; }
+    .hero-actions { justify-content: center; }
+    .hero-3d { max-width: 300px; }
+    .coverflow-viewport { height: 370px; }
+    .cf-card { width: 230px; height: 300px; margin-left: -115px; margin-top: -150px; }
+    .modal-box { grid-template-columns: 1fr; max-height: 92vh; overflow-y: auto; }
+    .modal-img img { max-height: 45vh; }
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .card-body { padding: 10px; gap: 8px; }
+    .card-title { font-size: 0.85rem; }
+    .card-actions { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0.001ms !important; animation-duration: 0.001ms !important; }
+    .card { opacity: 1 !important; --shift: 0px; }
+  }
+</style>
 </head>
 <body>
 
-<header class="bar">
-  <div class="mark">VELOURA</div>
-  <div class="rule"></div>
+<noscript>
+  <div style="padding:18px 20px;text-align:center;background:#111115;border-bottom:1px solid rgba(212,175,106,.28);">
+    <p style="font-size:1rem;font-weight:700;color:#f5f2eb;margin-bottom:10px;">القطعتين بـ ٩٩٩ جنيه · شامل الطباعة</p>
+    <a href="https://m.me/velourahoodies" target="_blank" rel="noreferrer" style="display:inline-block;padding:12px 22px;border-radius:12px;background:#d4af6a;color:#0b0b0e;font-weight:700;text-decoration:none;">تواصل على ماسنجر</a>
+  </div>
+</noscript>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#">
+      <span class="brand-en">VELOURA</span>
+      <span class="brand-ar">فيلورا</span>
+    </a>
+    <div class="top-price">القطعتين بـ ٩٩٩ جنيه</div>
+  </div>
 </header>
 
 <main>
   <section class="hero">
-    <div class="frame"><picture><source srcset="assets/4FLOEEOE.webp" type="image/webp"><img src="assets/4FLOEEOE.jpg" alt="هوديز كابلز بتصميم تيجان ملكية أسود وعنابي" width="900" height="1125"></picture></div>
-    <div class="hero-info">
-      <div class="kicker">هوديز كابلز · ٢٠٢٦</div>
-      <h1>قطعتين. حكاية واحدة.</h1>
-      <p class="sub">هودي للثنائيات، تصميم واحد على قطعتين</p>
-      <p class="sub2">اختار رقم التصميم وابعتهولنا على ماسنجر</p>
-      <div class="price"><b>٩٩٩ <i>جنيه</i></b><span>قطعتين · شامل الطباعة</span></div>
-      <div class="ctas">
-        <a class="btn" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer">تواصل على ماسنجر</a>
-        <a class="btn ghost" href="#designs">شوف التصميمات</a>
+    <div>
+      <div class="kicker">مجموعة هوديز الثنائيات · ٢٠٢٦</div>
+      <h1>قطعتين.<br>حكاية واحدة.</h1>
+      <p class="hero-sub">تشكيلة مختارة من ٧٣ تصميم هودي للثنائيات. قلّب المعرض ثلاثي الأبعاد، اختار التصميم اللي يعبّر عنكم، وابعتلنا رقمه أو صورته على ماسنجر للحجز الفوري.</p>
+      <div class="price-box">
+        <div class="price-num">٩٩٩<small>جنيه</small></div>
+        <div class="price-meta">
+          <strong>سعر القطعتين معاً</strong>
+          شامل الطباعة بجودة عالية
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer">اطلب على ماسنجر الآن</a>
+        <a class="btn btn-ghost" href="#catalog">استعرض كل التصميمات (٧٣)</a>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="hero-3d" id="heroCard">
+        <picture>
+          <source srcset="assets/4FLOEEOE.webp" type="image/webp">
+          <img src="assets/4FLOEEOE.jpg" alt="هوديز كابلز بتصميم تيجان ملكية أسود وعنابي" width="900" height="1125">
+        </picture>
+        <div class="hero-3d-badge">
+          <div>
+            <strong>تيجان ملكية · أسود وعنابي</strong>
+            <div style="font-size:0.75rem;color:#9e9a90;">تصميم رقم ٤</div>
+          </div>
+          <span>٩٩٩ ج</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="designs" class="catalog">
+  <!-- 3D Interactive Coverflow -->
+  <section class="stage-section" aria-label="معرض ثلاثي الأبعاد">
     <div class="sec-head">
-      <div class="kicker">٧٣ تصميم</div>
-      <h2>اختار اللي يعجبك</h2>
-      <p>كل تصميم بيتطبع على قطعتين. لو عايز تعديل في التصميم، كلمنا على ماسنجر.</p>
+      <div>
+        <h2>المعرض ثلاثي الأبعاد</h2>
+        <p>اسحب الكروت يمين وشمال أو استخدم الأسهم للتنقل بعمق وحركة ناعمة</p>
+      </div>
     </div>
-    <div class="grid">
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/U2SUFCK5.webp" type="image/webp">
-            <img src="assets/U2SUFCK5.jpg" alt="هوديز كابلز بتصميم دبدوبين Better Together بلون بني وكريمي" loading="lazy" width="1106" height="1422">
-          </picture>
-          <span class="num">١</span>
-        </div>
-        <h3><span>دبدوبين</span><span class="en">Better Together</span></h3>
-        <p class="colors">بني وكريمي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/U2SUFCK5.jpg" download="veloura-bears.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/OD7TMN6C.webp" type="image/webp">
-            <img src="assets/OD7TMN6C.jpg" alt="هوديز كابلز بتصميم حروفكم مع قلوب بلون أسود وأبيض" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٢</span>
-        </div>
-        <h3>حروفكم مع قلوب</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/OD7TMN6C.jpg" download="veloura-am-hearts.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/VRGKG3XM.webp" type="image/webp">
-            <img src="assets/VRGKG3XM.jpg" alt="هوديز كابلز بتصميم نفس السماء بلون أسود وبيج" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٣</span>
-        </div>
-        <h3>نفس السماء</h3>
-        <p class="colors">أسود وبيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/VRGKG3XM.jpg" download="veloura-celestial.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/QENMZFTY.webp" type="image/webp">
-            <img src="assets/QENMZFTY.jpg" alt="هوديز كابلز بتصميم قلب بحر تشريحي بلون أسود وأسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٤</span>
-        </div>
-        <h3>قلب بحر تشريحي</h3>
-        <p class="colors">أسود وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/QENMZFTY.jpg" download="veloura-anatomical-hangers.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/R4THYRCN.webp" type="image/webp">
-            <img src="assets/R4THYRCN.jpg" alt="هوديز كابلز بتصميم تماثيل يونانية بلون أسود وبيج" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٥</span>
-        </div>
-        <h3>تماثيل يونانية</h3>
-        <p class="colors">أسود وبيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/R4THYRCN.jpg" download="veloura-statues.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/5PJXMD3R.webp" type="image/webp">
-            <img src="assets/5PJXMD3R.jpg" alt="هوديز كابلز بتصميم ولد وبنت Better Together بلون أسود وأسود" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٦</span>
-        </div>
-        <h3><span>ولد وبنت</span><span class="en">Better Together</span></h3>
-        <p class="colors">أسود وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/5PJXMD3R.jpg" download="veloura-streetlight.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/S2SWJD5S.webp" type="image/webp">
-            <img src="assets/S2SWJD5S.jpg" alt="هوديز كابلز بتصميم Two Souls One Story بلون أسود وأزرق" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٧</span>
-        </div>
-        <h3 class="en-only"><span class="lw">Two Souls One Story</span></h3>
-        <p class="colors">أسود وأزرق</p>
-        <div class="acts">
-          <a class="act dl" href="assets/S2SWJD5S.jpg" download="veloura-kiss.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/ITU3VWT5.webp" type="image/webp">
-            <img src="assets/ITU3VWT5.jpg" alt="هوديز كابلز بتصميم أنمي Same Soul بلون أسود وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٨</span>
-        </div>
-        <h3><span>أنمي</span><span class="en">Same Soul</span></h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/ITU3VWT5.jpg" download="veloura-sunmoon-tags.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/QQCOEJUM.webp" type="image/webp">
-            <img src="assets/QQCOEJUM.jpg" alt="هوديز كابلز بتصميم ليحتضنك بدلًا مني Better Together بلون أسود وأسود" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٩</span>
-        </div>
-        <h3><span>ليحتضنك بدلًا مني</span><span class="en">Better Together</span></h3>
-        <p class="colors">أسود وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/QQCOEJUM.jpg" download="veloura-skeleton.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/DHWANZZV.webp" type="image/webp">
-            <img src="assets/DHWANZZV.jpg" alt="هوديز كابلز بتصميم إيدين ماسكين بعض بلون أسود وأبيض" loading="lazy" width="1146" height="1372">
-          </picture>
-          <span class="num">١٠</span>
-        </div>
-        <h3>إيدين ماسكين بعض</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/DHWANZZV.jpg" download="veloura-animalheads.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/3XS2GVQK.webp" type="image/webp">
-            <img src="assets/3XS2GVQK.jpg" alt="هوديز كابلز بتصميم حرفك مع حبيب على الكم بلون أسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">١١</span>
-        </div>
-        <h3>حرفك مع حبيب على الكم</h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/3XS2GVQK.jpg" download="veloura-ruffyou.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/DCWS3PDJ.webp" type="image/webp">
-            <img src="assets/DCWS3PDJ.jpg" alt="هوديز كابلز بتصميم My Heart With You بلون أسود وأسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">١٢</span>
-        </div>
-        <h3 class="en-only"><span class="lw">My Heart With You</span></h3>
-        <p class="colors">أسود وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/DCWS3PDJ.jpg" download="veloura-kingqueen.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/5VPZB7OD.webp" type="image/webp">
-            <img src="assets/5VPZB7OD.jpg" alt="هوديز كابلز بتصميم حرف عربي وتاريخكم بلون أسود وأبيض" loading="lazy" width="1087" height="1446">
-          </picture>
-          <span class="num">١٣</span>
-        </div>
-        <h3>حرف عربي وتاريخكم</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/5VPZB7OD.jpg" download="veloura-flowersback.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/M3UDIDPK.webp" type="image/webp">
-            <img src="assets/M3UDIDPK.jpg" alt="هوديز كابلز بتصميم قلب بيحضن مع تاريخكم بلون كريمي وبني غامق" loading="lazy" width="1120" height="1404">
-          </picture>
-          <span class="num">١٤</span>
-        </div>
-        <h3>قلب بيحضن مع تاريخكم</h3>
-        <p class="colors">كريمي وبني غامق</p>
-        <div class="acts">
-          <a class="act dl" href="assets/M3UDIDPK.jpg" download="veloura-heartsflat.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/6IISD5PW.webp" type="image/webp">
-            <img src="assets/6IISD5PW.jpg" alt="هوديز كابلز بتصميم قفل ومفتاح ذهبي بلون رمادي غامق وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">١٥</span>
-        </div>
-        <h3>قفل ومفتاح ذهبي</h3>
-        <p class="colors">رمادي غامق وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/6IISD5PW.jpg" download="veloura-elephants.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/EOLZ6WJZ.webp" type="image/webp">
-            <img src="assets/EOLZ6WJZ.jpg" alt="هوديز كابلز بتصميم صاروخ وكوكب بلون كحلي وأسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">١٦</span>
-        </div>
-        <h3>صاروخ وكوكب</h3>
-        <p class="colors">كحلي وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/EOLZ6WJZ.jpg" download="veloura-twohearts.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/QPUP3CRP.webp" type="image/webp">
-            <img src="assets/QPUP3CRP.jpg" alt="هوديز كابلز بتصميم قلوب بحروفكم بلون أبيض" loading="lazy" width="1180" height="1333">
-          </picture>
-          <span class="num">١٧</span>
-        </div>
-        <h3>قلوب بحروفكم</h3>
-        <p class="colors">أبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/QPUP3CRP.jpg" download="veloura-white-hearts-letters.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/MLD6ZSKS.webp" type="image/webp">
-            <img src="assets/MLD6ZSKS.jpg" alt="هوديز كابلز بتصميم تاج القلب Better Together بلون أخضر غامق وأخضر فاتح" loading="lazy" width="1199" height="1312">
-          </picture>
-          <span class="num">١٨</span>
-        </div>
-        <h3><span>تاج القلب</span><span class="en">Better Together</span></h3>
-        <p class="colors">أخضر غامق وأخضر فاتح</p>
-        <div class="acts">
-          <a class="act dl" href="assets/MLD6ZSKS.jpg" download="veloura-crown-better-together.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/RX2YZLUU.webp" type="image/webp">
-            <img src="assets/RX2YZLUU.jpg" alt="هوديز كابلز بتصميم ليحتضنك بدلًا مني بلون أسود" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">١٩</span>
-        </div>
-        <h3>ليحتضنك بدلًا مني</h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/RX2YZLUU.jpg" download="veloura-crown-hug.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/46RJSVOX.webp" type="image/webp">
-            <img src="assets/46RJSVOX.jpg" alt="هوديز كابلز بتصميم قلب مطرز بلون أبيض وأسود" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٢٠</span>
-        </div>
-        <h3>قلب مطرز</h3>
-        <p class="colors">أبيض وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/46RJSVOX.jpg" download="veloura-embroidered-hearts.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/ELC553YS.webp" type="image/webp">
-            <img src="assets/ELC553YS.jpg" alt="هوديز كابلز بتصميم مونوجرام حرفكم بلون أسود وجملي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢١</span>
-        </div>
-        <h3>مونوجرام حرفكم</h3>
-        <p class="colors">أسود وجملي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/ELC553YS.jpg" download="veloura-02-monogram.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/4FLOEEOE.webp" type="image/webp">
-            <img src="assets/4FLOEEOE.jpg" alt="هوديز كابلز بتصميم تيجان ملكية بلون أسود وعنابي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٢</span>
-        </div>
-        <h3>تيجان ملكية</h3>
-        <p class="colors">أسود وعنابي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/4FLOEEOE.jpg" download="veloura-04-royal-crowns.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/JIQHKKYM.webp" type="image/webp">
-            <img src="assets/JIQHKKYM.jpg" alt="هوديز كابلز بتصميم قفل ومفتاح بلون رمادي غامق وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٣</span>
-        </div>
-        <h3>قفل ومفتاح</h3>
-        <p class="colors">رمادي غامق وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/JIQHKKYM.jpg" download="veloura-05-lock-key.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/6A4YPGLB.webp" type="image/webp">
-            <img src="assets/6A4YPGLB.jpg" alt="هوديز كابلز بتصميم قطع بازل بتكمل بعض بلون كحلي ورمادي فاتح" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٤</span>
-        </div>
-        <h3>قطع بازل بتكمل بعض</h3>
-        <p class="colors">كحلي ورمادي فاتح</p>
-        <div class="acts">
-          <a class="act dl" href="assets/6A4YPGLB.jpg" download="veloura-06-puzzle.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/5ZEXWEXE.webp" type="image/webp">
-            <img src="assets/5ZEXWEXE.jpg" alt="هوديز كابلز بتصميم نفس الرسمة بالعكس بلون أسود وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٥</span>
-        </div>
-        <h3>نفس الرسمة بالعكس</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/5ZEXWEXE.jpg" download="veloura-08-inverted-twins.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/MWB2BCP3.webp" type="image/webp">
-            <img src="assets/MWB2BCP3.jpg" alt="هوديز كابلز بتصميم أبراج النجوم بلون كحلي وبترولي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٦</span>
-        </div>
-        <h3>أبراج النجوم</h3>
-        <p class="colors">كحلي وبترولي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/MWB2BCP3.jpg" download="veloura-16-constellations.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/WUM53EME.webp" type="image/webp">
-            <img src="assets/WUM53EME.jpg" alt="هوديز كابلز بتصميم تشيبي كيوت بلون رمادي فاتح ولافندر" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٧</span>
-        </div>
-        <h3>تشيبي كيوت</h3>
-        <p class="colors">رمادي فاتح ولافندر</p>
-        <div class="acts">
-          <a class="act dl" href="assets/WUM53EME.jpg" download="veloura-20-chibi.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/OFIGCEL3.webp" type="image/webp">
-            <img src="assets/OFIGCEL3.jpg" alt="هوديز كابلز بتصميم كوكب وصاروخ بلون كحلي ورمادي مزرق" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٨</span>
-        </div>
-        <h3>كوكب وصاروخ</h3>
-        <p class="colors">كحلي ورمادي مزرق</p>
-        <div class="acts">
-          <a class="act dl" href="assets/OFIGCEL3.jpg" download="veloura-30-planet-rocket.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/Y4BVXRCR.webp" type="image/webp">
-            <img src="assets/Y4BVXRCR.jpg" alt="هوديز كابلز بتصميم مركب وطيارة بلون سماوي وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٢٩</span>
-        </div>
-        <h3>مركب وطيارة</h3>
-        <p class="colors">سماوي وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/Y4BVXRCR.jpg" download="veloura-31-boat-plane.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/OJLUHDAV.webp" type="image/webp">
-            <img src="assets/OJLUHDAV.jpg" alt="هوديز كابلز بتصميم قطة وسمكة بلون رمادي غامق وسماوي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٠</span>
-        </div>
-        <h3>قطة وسمكة</h3>
-        <p class="colors">رمادي غامق وسماوي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/OJLUHDAV.jpg" download="veloura-32-cat-fish.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/F6MUHXA5.webp" type="image/webp">
-            <img src="assets/F6MUHXA5.jpg" alt="هوديز كابلز بتصميم أفوكادو بلون زيتي وبيج" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣١</span>
-        </div>
-        <h3>أفوكادو</h3>
-        <p class="colors">زيتي وبيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/F6MUHXA5.jpg" download="veloura-34-avocado.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/PFNXKSES.webp" type="image/webp">
-            <img src="assets/PFNXKSES.jpg" alt="هوديز كابلز بتصميم دبدوبين حضن بلون بني وبيج" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٢</span>
-        </div>
-        <h3>دبدوبين حضن</h3>
-        <p class="colors">بني وبيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/PFNXKSES.jpg" download="veloura-35-teddies.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/6EBOKMFH.webp" type="image/webp">
-            <img src="assets/6EBOKMFH.jpg" alt="هوديز كابلز بتصميم قمر ورائد فضاء بلون كحلي وأسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٣</span>
-        </div>
-        <h3>قمر ورائد فضاء</h3>
-        <p class="colors">كحلي وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/6EBOKMFH.jpg" download="veloura-43-moon-astronaut.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/JUJWZDM5.webp" type="image/webp">
-            <img src="assets/JUJWZDM5.jpg" alt="هوديز كابلز بتصميم دبابيس خريطة بلون جنزاري وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٤</span>
-        </div>
-        <h3>دبابيس خريطة</h3>
-        <p class="colors">جنزاري وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/JUJWZDM5.jpg" download="veloura-55-mappins.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/45VBJ7HS.webp" type="image/webp">
-            <img src="assets/45VBJ7HS.jpg" alt="هوديز كابلز بتصميم نجوم الدب الأكبر بلون كحلي وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٥</span>
-        </div>
-        <h3>نجوم الدب الأكبر</h3>
-        <p class="colors">كحلي وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/45VBJ7HS.jpg" download="veloura-56-dipper.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/EPG2IVZQ.webp" type="image/webp">
-            <img src="assets/EPG2IVZQ.jpg" alt="هوديز كابلز بتصميم شرنقة وفراشة بلون سماوي وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٦</span>
-        </div>
-        <h3>شرنقة وفراشة</h3>
-        <p class="colors">سماوي وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/EPG2IVZQ.jpg" download="veloura-73-butterfly.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/BZ6XDQPI.webp" type="image/webp">
-            <img src="assets/BZ6XDQPI.jpg" alt="هوديز كابلز بتصميم برطمان يراعات بلون كحلي وكريمي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٧</span>
-        </div>
-        <h3>برطمان يراعات</h3>
-        <p class="colors">كحلي وكريمي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/BZ6XDQPI.jpg" download="veloura-75-fireflies.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/4OQKYKTM.webp" type="image/webp">
-            <img src="assets/4OQKYKTM.jpg" alt="هوديز كابلز بتصميم شهب في الصحراء البيضاء بلون أسود ورمادي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٨</span>
-        </div>
-        <h3>شهب في الصحراء البيضاء</h3>
-        <p class="colors">أسود ورمادي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/4OQKYKTM.jpg" download="veloura-76-shootingstars.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/PC7L4TLS.webp" type="image/webp">
-            <img src="assets/PC7L4TLS.jpg" alt="هوديز كابلز بتصميم ريشة وعصفورة بلون بترولي وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٣٩</span>
-        </div>
-        <h3>ريشة وعصفورة</h3>
-        <p class="colors">بترولي وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/PC7L4TLS.jpg" download="veloura-83-feather.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/GMKIYIK3.webp" type="image/webp">
-            <img src="assets/GMKIYIK3.jpg" alt="هوديز كابلز بتصميم ندفة تلج وجوانتي بلون كحلي وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٤٠</span>
-        </div>
-        <h3>ندفة تلج وجوانتي</h3>
-        <p class="colors">كحلي وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/GMKIYIK3.jpg" download="veloura-87-snowflake.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new01.webp" type="image/webp">
-            <img src="assets/new01.jpg" alt="هوديز كابلز بتصميم شمس وقمر Different Souls بلون أسود وبيج" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٤١</span>
-        </div>
-        <h3><span>شمس وقمر</span><span class="en">Different Souls</span></h3>
-        <p class="colors">أسود وبيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new01.jpg" download="veloura-sun-moon.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new02.webp" type="image/webp">
-            <img src="assets/new02.jpg" alt="هوديز كابلز بتصميم قط وعظمة سمكة بلون أسود وأبيض" loading="lazy" width="794" height="786">
-          </picture>
-          <span class="num">٤٢</span>
-        </div>
-        <h3>قط وعظمة سمكة</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new02.jpg" download="veloura-cat-fishbone.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new03.webp" type="image/webp">
-            <img src="assets/new03.jpg" alt="هوديز كابلز بتصميم رسومات كارتون بلون أزرق وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٤٣</span>
-        </div>
-        <h3>رسومات كارتون</h3>
-        <p class="colors">أزرق وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new03.jpg" download="veloura-cartoon.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new04.webp" type="image/webp">
-            <img src="assets/new04.jpg" alt="هوديز كابلز بتصميم حروف الحب بلون أسود وأبيض" loading="lazy" width="736" height="920">
-          </picture>
-          <span class="num">٤٤</span>
-        </div>
-        <h3>حروف الحب</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new04.jpg" download="veloura-love-letters.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new05.webp" type="image/webp">
-            <img src="assets/new05.jpg" alt="هوديز كابلز بتصميم دبدوب وقلب بلون أسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٤٥</span>
-        </div>
-        <h3>دبدوب وقلب</h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new05.jpg" download="veloura-teddy-heart.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new06.webp" type="image/webp">
-            <img src="assets/new06.jpg" alt="هوديز كابلز بتصميم دبدوبين بإيد بعض بلون بيج" loading="lazy" width="736" height="736">
-          </picture>
-          <span class="num">٤٦</span>
-        </div>
-        <h3>دبدوبين بإيد بعض</h3>
-        <p class="colors">بيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new06.jpg" download="veloura-teddies-hands.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new07.webp" type="image/webp">
-            <img src="assets/new07.jpg" alt="هوديز كابلز بتصميم توم وجيري بلون أسود ووردي" loading="lazy" width="736" height="736">
-          </picture>
-          <span class="num">٤٧</span>
-        </div>
-        <h3>توم وجيري</h3>
-        <p class="colors">أسود ووردي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new07.jpg" download="veloura-tom-jerry-pink.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new08.webp" type="image/webp">
-            <img src="assets/new08.jpg" alt="هوديز كابلز بتصميم توم وجيري بلون أبيض وأسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٤٨</span>
-        </div>
-        <h3>توم وجيري</h3>
-        <p class="colors">أبيض وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new08.jpg" download="veloura-tom-jerry-bw.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new09.webp" type="image/webp">
-            <img src="assets/new09.jpg" alt="هوديز كابلز بتصميم خط جرافيتي بلون أسود" loading="lazy" width="684" height="736">
-          </picture>
-          <span class="num">٤٩</span>
-        </div>
-        <h3>خط جرافيتي</h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new09.jpg" download="veloura-graffiti.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new10.webp" type="image/webp">
-            <img src="assets/new10.jpg" alt="هوديز كابلز بتصميم حصان وتاريخ بلون أسود وأبيض" loading="lazy" width="735" height="916">
-          </picture>
-          <span class="num">٥٠</span>
-        </div>
-        <h3>حصان وتاريخ</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new10.jpg" download="veloura-horse-date.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new11.webp" type="image/webp">
-            <img src="assets/new11.jpg" alt="هوديز كابلز بتصميم قطط صغيرة بلون كريمي وكحلي" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٥١</span>
-        </div>
-        <h3>قطط صغيرة</h3>
-        <p class="colors">كريمي وكحلي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new11.jpg" download="veloura-kittens.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new12.webp" type="image/webp">
-            <img src="assets/new12.jpg" alt="هوديز كابلز بتصميم Better Together خطوط بلون أبيض وأسود" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٥٢</span>
-        </div>
-        <h3><span class="lw">Better Together </span>خطوط</h3>
-        <p class="colors">أبيض وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new12.jpg" download="veloura-better-together-lines.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new13.webp" type="image/webp">
-            <img src="assets/new13.jpg" alt="هوديز كابلز بتصميم مونوجرام W بلون أسود" loading="lazy" width="1254" height="1566">
-          </picture>
-          <span class="num">٥٣</span>
-        </div>
-        <h3>مونوجرام <span class="lw">W</span></h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new13.jpg" download="veloura-monogram-w.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new14.webp" type="image/webp">
-            <img src="assets/new14.jpg" alt="هوديز كابلز بتصميم توم وجيري بلون أصفر خردلي" loading="lazy" width="1600" height="1600">
-          </picture>
-          <span class="num">٥٤</span>
-        </div>
-        <h3>توم وجيري</h3>
-        <p class="colors">أصفر خردلي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new14.jpg" download="veloura-tom-jerry-mustard.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new15.webp" type="image/webp">
-            <img src="assets/new15.jpg" alt="هوديز كابلز بتصميم Fight و Nugget بلون أسود وأبيض" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٥٥</span>
-        </div>
-        <h3><span class="lw">Fight </span>و <span class="lw">Nugget</span></h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new15.jpg" download="veloura-fight-nugget.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new16.webp" type="image/webp">
-            <img src="assets/new16.jpg" alt="هوديز كابلز بتصميم حصان ومونوجرام بلون أسود وأبيض" loading="lazy" width="745" height="985">
-          </picture>
-          <span class="num">٥٦</span>
-        </div>
-        <h3>حصان ومونوجرام</h3>
-        <p class="colors">أسود وأبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new16.jpg" download="veloura-horse-monogram.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new17.webp" type="image/webp">
-            <img src="assets/new17.jpg" alt="هوديز كابلز بتصميم قطة كيوت بلون أخضر فاتح وأخضر غامق" loading="lazy" width="736" height="981">
-          </picture>
-          <span class="num">٥٧</span>
-        </div>
-        <h3>قطة كيوت</h3>
-        <p class="colors">أخضر فاتح وأخضر غامق</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new17.jpg" download="veloura-cute-cat.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new18.webp" type="image/webp">
-            <img src="assets/new18.jpg" alt="هوديز كابلز بتصميم قطتين كيوت بلون أبيض" loading="lazy" width="720" height="730">
-          </picture>
-          <span class="num">٥٨</span>
-        </div>
-        <h3>قطتين كيوت</h3>
-        <p class="colors">أبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new18.jpg" download="veloura-two-cats.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new19.webp" type="image/webp">
-            <img src="assets/new19.jpg" alt="هوديز كابلز بتصميم أنمي ووردة بلون أبيض" loading="lazy" width="1588" height="1588">
-          </picture>
-          <span class="num">٥٩</span>
-        </div>
-        <h3>أنمي ووردة</h3>
-        <p class="colors">أبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new19.jpg" download="veloura-anime-rose.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new20.webp" type="image/webp">
-            <img src="assets/new20.jpg" alt="هوديز كابلز بتصميم كوكب صغير بلون رمادي وكحلي" loading="lazy" width="1280" height="1600">
-          </picture>
-          <span class="num">٦٠</span>
-        </div>
-        <h3>كوكب صغير</h3>
-        <p class="colors">رمادي وكحلي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new20.jpg" download="veloura-small-planet.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new21.webp" type="image/webp">
-            <img src="assets/new21.jpg" alt="هوديز كابلز بتصميم مونوجرام V بلون أبيض وأخضر" loading="lazy" width="1200" height="1599">
-          </picture>
-          <span class="num">٦١</span>
-        </div>
-        <h3>مونوجرام <span class="lw">V</span></h3>
-        <p class="colors">أبيض وأخضر</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new21.jpg" download="veloura-monogram-v.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new22.webp" type="image/webp">
-            <img src="assets/new22.jpg" alt="هوديز كابلز بتصميم To the Moon and Back بلون أسود" loading="lazy" width="1122" height="1402">
-          </picture>
-          <span class="num">٦٢</span>
-        </div>
-        <h3 class="en-only"><span class="lw">To the Moon and Back</span></h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new22.jpg" download="veloura-moon-back.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new23.webp" type="image/webp">
-            <img src="assets/new23.jpg" alt="هوديز كابلز بتصميم قلب وانفينيتي بلون أسود" loading="lazy" width="1244" height="1600">
-          </picture>
-          <span class="num">٦٣</span>
-        </div>
-        <h3>قلب وانفينيتي</h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new23.jpg" download="veloura-infinity-heart.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new24.webp" type="image/webp">
-            <img src="assets/new24.jpg" alt="هوديز كابلز بتصميم أجنحة ملاك بلون أسود" loading="lazy" width="736" height="736">
-          </picture>
-          <span class="num">٦٤</span>
-        </div>
-        <h3>أجنحة ملاك</h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new24.jpg" download="veloura-angel-wings.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new25.webp" type="image/webp">
-            <img src="assets/new25.jpg" alt="هوديز كابلز بتصميم Happy بلون كريمي وبني" loading="lazy" width="736" height="703">
-          </picture>
-          <span class="num">٦٥</span>
-        </div>
-        <h3 class="en-only"><span class="lw">Happy</span></h3>
-        <p class="colors">كريمي وبني</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new25.jpg" download="veloura-happy.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new26.webp" type="image/webp">
-            <img src="assets/new26.jpg" alt="هوديز كابلز بتصميم نسر My Soulmate بلون أبيض" loading="lazy" width="736" height="920">
-          </picture>
-          <span class="num">٦٦</span>
-        </div>
-        <h3><span>نسر</span><span class="en">My Soulmate</span></h3>
-        <p class="colors">أبيض</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new26.jpg" download="veloura-eagle-soulmate.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new27.webp" type="image/webp">
-            <img src="assets/new27.jpg" alt="هوديز كابلز بتصميم خطوط بسيطة بلون لافندر وأزرق" loading="lazy" width="1199" height="1312">
-          </picture>
-          <span class="num">٦٧</span>
-        </div>
-        <h3>خطوط بسيطة</h3>
-        <p class="colors">لافندر وأزرق</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new27.jpg" download="veloura-line-art.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new28.webp" type="image/webp">
-            <img src="assets/new28.jpg" alt="هوديز كابلز بتصميم تيجان عنابي بلون عنابي" loading="lazy" width="1244" height="1600">
-          </picture>
-          <span class="num">٦٨</span>
-        </div>
-        <h3>تيجان عنابي</h3>
-        <p class="colors">عنابي</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new28.jpg" download="veloura-maroon-crowns.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new29.webp" type="image/webp">
-            <img src="assets/new29.jpg" alt="هوديز كابلز بتصميم Better Half بلون أسود" loading="lazy" width="1254" height="1254">
-          </picture>
-          <span class="num">٦٩</span>
-        </div>
-        <h3 class="en-only"><span class="lw">Better Half</span></h3>
-        <p class="colors">أسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new29.jpg" download="veloura-better-half.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new30.webp" type="image/webp">
-            <img src="assets/new30.jpg" alt="هوديز كابلز بتصميم قطط وقلب بلون أبيض وأسود" loading="lazy" width="736" height="736">
-          </picture>
-          <span class="num">٧٠</span>
-        </div>
-        <h3>قطط وقلب</h3>
-        <p class="colors">أبيض وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new30.jpg" download="veloura-cats-heart.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new31.webp" type="image/webp">
-            <img src="assets/new31.jpg" alt="هوديز كابلز بتصميم قلوب حمراء بلون أبيض وأسود" loading="lazy" width="1244" height="1600">
-          </picture>
-          <span class="num">٧١</span>
-        </div>
-        <h3>قلوب حمراء</h3>
-        <p class="colors">أبيض وأسود</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new31.jpg" download="veloura-red-hearts.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new32.webp" type="image/webp">
-            <img src="assets/new32.jpg" alt="هوديز كابلز بتصميم أجنحة بلون بيج وأزرق" loading="lazy" width="1200" height="1500">
-          </picture>
-          <span class="num">٧٢</span>
-        </div>
-        <h3>أجنحة</h3>
-        <p class="colors">بيج وأزرق</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new32.jpg" download="veloura-wings.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
-          <picture>
-            <source srcset="assets/new33.webp" type="image/webp">
-            <img src="assets/new33.jpg" alt="هوديز كابلز بتصميم فراشة زرقاء بلون بيج" loading="lazy" width="736" height="736">
-          </picture>
-          <span class="num">٧٣</span>
-        </div>
-        <h3>فراشة زرقاء</h3>
-        <p class="colors">بيج</p>
-        <div class="acts">
-          <a class="act dl" href="assets/new33.jpg" download="veloura-blue-butterfly.jpg" target="_blank" rel="noreferrer"><span class="lg">حمّل التصميم وابعته لشريكك</span><span class="sm">حمّل وابعته</span></a>
-          <a class="act mg" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer"><span class="lg">تواصل على ماسنجر للحجز</span><span class="sm">تواصل</span></a>
-        </div>
-      </article>
+    <div class="coverflow-viewport" id="cfViewport">
+      <div class="coverflow-track" id="cfTrack"></div>
     </div>
+    <div class="stage-controls">
+      <button class="nav-btn" id="cfPrev" aria-label="التصميم السابق">‹</button>
+      <span class="stage-counter" id="cfCounter">1 / 73</span>
+      <button class="nav-btn" id="cfNext" aria-label="التصميم التالي">›</button>
+    </div>
+  </section>
+
+  <!-- Full Catalog Grid -->
+  <section id="catalog" class="catalog-section">
+    <div class="sec-head" style="padding:0;">
+      <div>
+        <h2>كل التصميمات (<span id="visibleCount">73</span>)</h2>
+        <p>اضغط على أي صورة للتكبير، أو حمّلها وابعتها لشريكك قبل الحجز</p>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="tabs" id="filterTabs">
+        <button class="tab active" data-filter="all">الكل (73)</button>
+        <button class="tab" data-filter="numbered">المرقّم (20)</button>
+        <button class="tab" data-filter="classic">كلاسيك (53)</button>
+      </div>
+      <input type="search" id="searchInput" class="search-input" placeholder="ابحث باسم التصميم أو اللون أو الرقم...">
+    </div>
+
+    <div class="grid" id="grid"></div>
   </section>
 </main>
 
 <footer>
-  <div class="rule"></div>
-  <p class="ft">فيلورا · VELOURA</p>
-  <p class="ft2">القطعتين بـ ٩٩٩ جنيه · شامل الطباعة · الطلب على ماسنجر</p>
+  <strong>VELOURA</strong>
+  <p>فيلورا هوديز للثنائيات · القطعتين بـ ٩٩٩ جنيه شامل الطباعة · الطلب عبر ماسنجر</p>
 </footer>
 
-<div class="sticky">
-  <span>القطعتين بـ ٩٩٩ جنيه</span>
-  <a href="https://m.me/velourahoodies" target="_blank" rel="noreferrer">تواصل على ماسنجر</a>
+<div class="sticky-bar">
+  <span class="sticky-price">القطعتين بـ <b>٩٩٩ جنيه</b><span class="sticky-more"> · شامل الطباعة</span></span>
+  <a class="btn btn-primary" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer">اطلب على ماسنجر</a>
 </div>
 
+<!-- Lightbox Modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+    <div class="modal-img"><picture><source id="modalSrc" type="image/webp"><img id="modalImg" alt=""></picture></div>
+    <div class="modal-info">
+      <span class="kicker" id="modalBadge" style="margin:0;">تصميم</span>
+      <h3 id="modalTitle" style="font-size:1.45rem;font-weight:800;"></h3>
+      <p id="modalColors" style="color:var(--muted);"></p>
+      <div class="modal-price"><b>٩٩٩ جنيه</b><span>للقطعتين · شامل الطباعة</span></div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
+        <a id="modalOrder" class="btn btn-primary" href="https://m.me/velourahoodies" target="_blank" rel="noreferrer">حجز التصميم على ماسنجر</a>
+        <a id="modalDl" class="btn btn-ghost" href="#" download>حمّل صورة التصميم وابعته لشريكك</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const MESSENGER_URL = "https://m.me/velourahoodies";
+
+const DESIGNS = [
+  { id: 1, num: null, name: "دبدوبين Better Together", colors: "بني وكريمي", src: "assets/U2SUFCK5.jpg", file: "veloura-bears.jpg" },
+  { id: 2, num: null, name: "حروفكم مع قلوب", colors: "أسود وأبيض", src: "assets/OD7TMN6C.jpg", file: "veloura-am-hearts.jpg" },
+  { id: 3, num: null, name: "نفس السماء", colors: "أسود وبيج", src: "assets/VRGKG3XM.jpg", file: "veloura-celestial.jpg" },
+  { id: 4, num: null, name: "قلب بحر تشريحي", colors: "أسود وأسود", src: "assets/QENMZFTY.jpg", file: "veloura-anatomical-hangers.jpg" },
+  { id: 5, num: null, name: "تماثيل يونانية", colors: "أسود وبيج", src: "assets/R4THYRCN.jpg", file: "veloura-statues.jpg" },
+  { id: 6, num: null, name: "ولد وبنت Better Together", colors: "أسود وأسود", src: "assets/5PJXMD3R.jpg", file: "veloura-streetlight.jpg" },
+  { id: 7, num: null, name: "Two Souls One Story", colors: "أسود وأزرق", src: "assets/S2SWJD5S.jpg", file: "veloura-kiss.jpg" },
+  { id: 8, num: null, name: "أنمي Same Soul", colors: "أسود وأبيض", src: "assets/ITU3VWT5.jpg", file: "veloura-sunmoon-tags.jpg" },
+  { id: 9, num: null, name: "ليحتضنك بدلًا مني Better Together", colors: "أسود وأسود", src: "assets/QQCOEJUM.jpg", file: "veloura-skeleton.jpg" },
+  { id: 10, num: null, name: "إيدين ماسكين بعض", colors: "أسود وأبيض", src: "assets/DHWANZZV.jpg", file: "veloura-animalheads.jpg" },
+  { id: 11, num: null, name: "حرفك مع حبيب على الكم", colors: "أسود", src: "assets/3XS2GVQK.jpg", file: "veloura-ruffyou.jpg" },
+  { id: 12, num: null, name: "My Heart With You", colors: "أسود وأسود", src: "assets/DCWS3PDJ.jpg", file: "veloura-kingqueen.jpg" },
+  { id: 13, num: null, name: "حرف عربي وتاريخكم", colors: "أسود وأبيض", src: "assets/5VPZB7OD.jpg", file: "veloura-flowersback.jpg" },
+  { id: 14, num: null, name: "قلب بيحضن مع تاريخكم", colors: "كريمي وبني غامق", src: "assets/M3UDIDPK.jpg", file: "veloura-heartsflat.jpg" },
+  { id: 15, num: null, name: "قفل ومفتاح ذهبي", colors: "رمادي غامق وأبيض", src: "assets/6IISD5PW.jpg", file: "veloura-elephants.jpg" },
+  { id: 16, num: null, name: "صاروخ وكوكب", colors: "كحلي وأسود", src: "assets/EOLZ6WJZ.jpg", file: "veloura-twohearts.jpg" },
+  { id: 17, num: null, name: "قلوب بحروفكم", colors: "أبيض", src: "assets/QPUP3CRP.jpg", file: "veloura-white-hearts-letters.jpg" },
+  { id: 18, num: null, name: "تاج القلب Better Together", colors: "أخضر غامق وأخضر فاتح", src: "assets/MLD6ZSKS.jpg", file: "veloura-crown-better-together.jpg" },
+  { id: 19, num: null, name: "ليحتضنك بدلًا مني", colors: "أسود", src: "assets/RX2YZLUU.jpg", file: "veloura-crown-hug.jpg" },
+  { id: 20, num: null, name: "قلب مطرز", colors: "أبيض وأسود", src: "assets/46RJSVOX.jpg", file: "veloura-embroidered-hearts.jpg" },
+  { id: 21, num: 2, name: "مونوجرام حرفكم", colors: "أسود وجملي", src: "assets/ELC553YS.jpg", file: "veloura-02-monogram.jpg" },
+  { id: 22, num: 4, name: "تيجان ملكية", colors: "أسود وعنابي", src: "assets/4FLOEEOE.jpg", file: "veloura-04-royal-crowns.jpg" },
+  { id: 23, num: 5, name: "قفل ومفتاح", colors: "رمادي غامق وأبيض", src: "assets/JIQHKKYM.jpg", file: "veloura-05-lock-key.jpg" },
+  { id: 24, num: 6, name: "قطع بازل بتكمل بعض", colors: "كحلي ورمادي فاتح", src: "assets/6A4YPGLB.jpg", file: "veloura-06-puzzle.jpg" },
+  { id: 25, num: 8, name: "نفس الرسمة بالعكس", colors: "أسود وأبيض", src: "assets/5ZEXWEXE.jpg", file: "veloura-08-inverted-twins.jpg" },
+  { id: 26, num: 16, name: "أبراج النجوم", colors: "كحلي وبترولي", src: "assets/MWB2BCP3.jpg", file: "veloura-16-constellations.jpg" },
+  { id: 27, num: 20, name: "تشيبي كيوت", colors: "رمادي فاتح ولافندر", src: "assets/WUM53EME.jpg", file: "veloura-20-chibi.jpg" },
+  { id: 28, num: 30, name: "كوكب وصاروخ", colors: "كحلي ورمادي مزرق", src: "assets/OFIGCEL3.jpg", file: "veloura-30-planet-rocket.jpg" },
+  { id: 29, num: 31, name: "مركب وطيارة", colors: "سماوي وأبيض", src: "assets/Y4BVXRCR.jpg", file: "veloura-31-boat-plane.jpg" },
+  { id: 30, num: 32, name: "قطة وسمكة", colors: "رمادي غامق وسماوي", src: "assets/OJLUHDAV.jpg", file: "veloura-32-cat-fish.jpg" },
+  { id: 31, num: 34, name: "أفوكادو", colors: "زيتي وبيج", src: "assets/F6MUHXA5.jpg", file: "veloura-34-avocado.jpg" },
+  { id: 32, num: 35, name: "دبدوبين حضن", colors: "بني وبيج", src: "assets/PFNXKSES.jpg", file: "veloura-35-teddies.jpg" },
+  { id: 33, num: 43, name: "قمر ورائد فضاء", colors: "كحلي وأسود", src: "assets/6EBOKMFH.jpg", file: "veloura-43-moon-astronaut.jpg" },
+  { id: 34, num: 55, name: "دبابيس خريطة", colors: "جنزاري وأبيض", src: "assets/JUJWZDM5.jpg", file: "veloura-55-mappins.jpg" },
+  { id: 35, num: 56, name: "نجوم الدب الأكبر", colors: "كحلي وأبيض", src: "assets/45VBJ7HS.jpg", file: "veloura-56-dipper.jpg" },
+  { id: 36, num: 73, name: "شرنقة وفراشة", colors: "سماوي وأبيض", src: "assets/EPG2IVZQ.jpg", file: "veloura-73-butterfly.jpg" },
+  { id: 37, num: 75, name: "برطمان يراعات", colors: "كحلي وكريمي", src: "assets/BZ6XDQPI.jpg", file: "veloura-75-fireflies.jpg" },
+  { id: 38, num: 76, name: "شهب في الصحراء البيضاء", colors: "أسود ورمادي", src: "assets/4OQKYKTM.jpg", file: "veloura-76-shootingstars.jpg" },
+  { id: 39, num: 83, name: "ريشة وعصفورة", colors: "بترولي وأبيض", src: "assets/PC7L4TLS.jpg", file: "veloura-83-feather.jpg" },
+  { id: 40, num: 87, name: "ندفة تلج وجوانتي", colors: "كحلي وأبيض", src: "assets/GMKIYIK3.jpg", file: "veloura-87-snowflake.jpg" },
+  { id: 41, num: null, name: "شمس وقمر Different Souls", colors: "أسود وبيج", src: "assets/new01.jpg", file: "veloura-sun-moon.jpg" },
+  { id: 42, num: null, name: "قط وعظمة سمكة", colors: "أسود وأبيض", src: "assets/new02.jpg", file: "veloura-cat-fishbone.jpg" },
+  { id: 43, num: null, name: "رسومات كارتون", colors: "أزرق وأبيض", src: "assets/new03.jpg", file: "veloura-cartoon.jpg" },
+  { id: 44, num: null, name: "حروف الحب", colors: "أسود وأبيض", src: "assets/new04.jpg", file: "veloura-love-letters.jpg" },
+  { id: 45, num: null, name: "دبدوب وقلب", colors: "أسود", src: "assets/new05.jpg", file: "veloura-teddy-heart.jpg" },
+  { id: 46, num: null, name: "دبدوبين بإيد بعض", colors: "بيج", src: "assets/new06.jpg", file: "veloura-teddies-hands.jpg" },
+  { id: 47, num: null, name: "توم وجيري", colors: "أسود ووردي", src: "assets/new07.jpg", file: "veloura-tom-jerry-pink.jpg" },
+  { id: 48, num: null, name: "توم وجيري", colors: "أبيض وأسود", src: "assets/new08.jpg", file: "veloura-tom-jerry-bw.jpg" },
+  { id: 49, num: null, name: "خط جرافيتي", colors: "أسود", src: "assets/new09.jpg", file: "veloura-graffiti.jpg" },
+  { id: 50, num: null, name: "حصان وتاريخ", colors: "أسود وأبيض", src: "assets/new10.jpg", file: "veloura-horse-date.jpg" },
+  { id: 51, num: null, name: "قطط صغيرة", colors: "كريمي وكحلي", src: "assets/new11.jpg", file: "veloura-kittens.jpg" },
+  { id: 52, num: null, name: "Better Together خطوط", colors: "أبيض وأسود", src: "assets/new12.jpg", file: "veloura-better-together-lines.jpg" },
+  { id: 53, num: null, name: "مونوجرام W", colors: "أسود", src: "assets/new13.jpg", file: "veloura-monogram-w.jpg" },
+  { id: 54, num: null, name: "توم وجيري", colors: "أصفر خردلي", src: "assets/new14.jpg", file: "veloura-tom-jerry-mustard.jpg" },
+  { id: 55, num: null, name: "Fight و Nugget", colors: "أسود وأبيض", src: "assets/new15.jpg", file: "veloura-fight-nugget.jpg" },
+  { id: 56, num: null, name: "حصان ومونوجرام", colors: "أسود وأبيض", src: "assets/new16.jpg", file: "veloura-horse-monogram.jpg" },
+  { id: 57, num: null, name: "قطة كيوت", colors: "أخضر فاتح وأخضر غامق", src: "assets/new17.jpg", file: "veloura-cute-cat.jpg" },
+  { id: 58, num: null, name: "قطتين كيوت", colors: "أبيض", src: "assets/new18.jpg", file: "veloura-two-cats.jpg" },
+  { id: 59, num: null, name: "أنمي ووردة", colors: "أبيض", src: "assets/new19.jpg", file: "veloura-anime-rose.jpg" },
+  { id: 60, num: null, name: "كوكب صغير", colors: "رمادي وكحلي", src: "assets/new20.jpg", file: "veloura-small-planet.jpg" },
+  { id: 61, num: null, name: "مونوجرام V", colors: "أبيض وأخضر", src: "assets/new21.jpg", file: "veloura-monogram-v.jpg" },
+  { id: 62, num: null, name: "To the Moon and Back", colors: "أسود", src: "assets/new22.jpg", file: "veloura-moon-back.jpg" },
+  { id: 63, num: null, name: "قلب وانفينيتي", colors: "أسود", src: "assets/new23.jpg", file: "veloura-infinity-heart.jpg" },
+  { id: 64, num: null, name: "أجنحة ملاك", colors: "أسود", src: "assets/new24.jpg", file: "veloura-angel-wings.jpg" },
+  { id: 65, num: null, name: "Happy", colors: "كريمي وبني", src: "assets/new25.jpg", file: "veloura-happy.jpg" },
+  { id: 66, num: null, name: "نسر My Soulmate", colors: "أبيض", src: "assets/new26.jpg", file: "veloura-eagle-soulmate.jpg" },
+  { id: 67, num: null, name: "خطوط بسيطة", colors: "لافندر وأزرق", src: "assets/new27.jpg", file: "veloura-line-art.jpg" },
+  { id: 68, num: null, name: "تيجان عنابي", colors: "عنابي", src: "assets/new28.jpg", file: "veloura-maroon-crowns.jpg" },
+  { id: 69, num: null, name: "Better Half", colors: "أسود", src: "assets/new29.jpg", file: "veloura-better-half.jpg" },
+  { id: 70, num: null, name: "قطط وقلب", colors: "أبيض وأسود", src: "assets/new30.jpg", file: "veloura-cats-heart.jpg" },
+  { id: 71, num: null, name: "قلوب حمراء", colors: "أبيض وأسود", src: "assets/new31.jpg", file: "veloura-red-hearts.jpg" },
+  { id: 72, num: null, name: "أجنحة", colors: "بيج وأزرق", src: "assets/new32.jpg", file: "veloura-wings.jpg" },
+  { id: 73, num: null, name: "فراشة زرقاء", colors: "بيج", src: "assets/new33.jpg", file: "veloura-blue-butterfly.jpg" }
+];
+
+// Hero 3D Tilt
+const heroCard = document.getElementById("heroCard");
+if (heroCard && window.matchMedia("(pointer: fine)").matches) {
+  heroCard.addEventListener("mousemove", (e) => {
+    const r = heroCard.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    heroCard.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 14}deg) translateZ(8px)`;
+  });
+  heroCard.addEventListener("mouseleave", () => {
+    heroCard.style.transform = "rotateY(0deg) rotateX(0deg)";
+  });
+}
+
+// 3D Coverflow
+const cfTrack = document.getElementById("cfTrack");
+const cfCounter = document.getElementById("cfCounter");
+const cfViewport = document.getElementById("cfViewport");
+let activeIndex = 21; // يبدأ عند تيجان ملكية (رقم 4)
+
+const webpOf = (s) => s.replace(/\.jpg$/, ".webp");
+
+const cfNodes = DESIGNS.map((d, idx) => {
+  const el = document.createElement("div");
+  el.className = "cf-card";
+  const label = d.num ? `رقم ${d.num}` : `كلاسيك #${d.id}`;
+  el.innerHTML = `
+    <picture><source data-srcset="${webpOf(d.src)}" type="image/webp"><img data-src="${d.src}" alt="هوديز كابلز ${d.name} ${d.colors}" loading="lazy" decoding="async"></picture>
+    <div class="cf-overlay">
+      <span class="cf-num">${label}</span>
+      <div class="cf-title">${d.name}</div>
+      <div class="cf-color">${d.colors}</div>
+    </div>
+  `;
+  el.addEventListener("click", () => {
+    if (wasDragged) return;
+    if (idx === activeIndex) openModal(d);
+    else { activeIndex = idx; updateCoverflow(); }
+  });
+  cfTrack.appendChild(el);
+  return el;
+});
+
+function hydrateCard(el) {
+  const img = el.querySelector("img[data-src]");
+  if (!img) return;
+  const source = el.querySelector("source[data-srcset]");
+  if (source) { source.srcset = source.dataset.srcset; source.removeAttribute("data-srcset"); }
+  img.src = img.dataset.src;
+  img.removeAttribute("data-src");
+}
+
+function updateCoverflow() {
+  const total = DESIGNS.length;
+  const isMobile = window.innerWidth < 860;
+  const stepX = isMobile ? 130 : 210;
+  const stepZ = isMobile ? 120 : 180;
+
+  cfNodes.forEach((el, i) => {
+    let offset = i - activeIndex;
+    if (offset > total / 2) offset -= total;
+    if (offset < -total / 2) offset += total;
+
+    const abs = Math.abs(offset);
+    if (abs > 4) {
+      el.style.opacity = "0";
+      el.style.pointerEvents = "none";
+      el.style.transform = `translate3d(${offset * stepX}px, 0, -500px) scale(0.5)`;
+      el.classList.remove("active");
+      return;
+    }
+
+    const tx = offset * stepX;
+    const tz = -abs * stepZ;
+    const ry = offset === 0 ? 0 : (offset > 0 ? -34 : 34);
+    const scale = offset === 0 ? 1.04 : Math.max(0.7, 1 - abs * 0.12);
+    const opacity = offset === 0 ? 1 : Math.max(0.28, 1 - abs * 0.24);
+
+    hydrateCard(el);
+    el.style.opacity = opacity.toFixed(2);
+    el.style.zIndex = String(20 - abs);
+    el.style.pointerEvents = "auto";
+    el.style.transform = `translate3d(${tx}px, 0, ${tz}px) rotateY(${ry}deg) scale(${scale})`;
+    el.classList.toggle("active", offset === 0);
+  });
+
+  cfCounter.textContent = `${activeIndex + 1} / ${total}`;
+}
+
+function goPrev() { activeIndex = (activeIndex - 1 + DESIGNS.length) % DESIGNS.length; updateCoverflow(); }
+function goNext() { activeIndex = (activeIndex + 1) % DESIGNS.length; updateCoverflow(); }
+
+document.getElementById("cfPrev").addEventListener("click", goPrev);
+document.getElementById("cfNext").addEventListener("click", goNext);
+
+// Touch / Drag support for Coverflow
+let startX = null;
+let wasDragged = false;
+cfViewport.addEventListener("pointerdown", (e) => { startX = e.clientX; wasDragged = false; });
+cfViewport.addEventListener("pointermove", (e) => {
+  if (startX !== null && Math.abs(e.clientX - startX) > 12) wasDragged = true;
+}, { passive: true });
+cfViewport.addEventListener("pointerup", (e) => {
+  if (startX === null) return;
+  const dx = e.clientX - startX;
+  if (Math.abs(dx) > 40) { wasDragged = true; dx > 0 ? goPrev() : goNext(); }
+  startX = null;
+});
+cfViewport.addEventListener("pointercancel", () => { startX = null; });
+window.addEventListener("resize", updateCoverflow);
+updateCoverflow();
+
+// Grid Render + Filter + Search + 3D Card Tilt
+const grid = document.getElementById("grid");
+const visibleCount = document.getElementById("visibleCount");
+const searchInput = document.getElementById("searchInput");
+let currentFilter = "all";
+
+const revealObserver = ("IntersectionObserver" in window)
+  ? new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.05 })
+  : null;
+
+function renderGrid() {
+  const q = searchInput.value.trim().toLowerCase();
+  const list = DESIGNS.filter((d) => {
+    const matchFilter =
+      currentFilter === "all" ||
+      (currentFilter === "numbered" && d.num !== null) ||
+      (currentFilter === "classic" && d.num === null);
+    if (!matchFilter) return false;
+    if (!q) return true;
+    const text = `${d.name} ${d.colors} ${d.num || ""} ${d.id}`.toLowerCase();
+    return text.includes(q);
+  });
+
+  visibleCount.textContent = list.length;
+  grid.innerHTML = "";
+
+  list.forEach((d) => {
+    const label = d.num ? `رقم ${d.num}` : `#${d.id}`;
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="card-media">
+        <picture><source type="image/webp" srcset="${webpOf(d.src)}"><img src="${d.src}" alt="هوديز كابلز ${d.name} بلون ${d.colors}" loading="lazy" decoding="async"></picture>
+        <div class="card-glare"></div>
+        <span class="badge-num">${label}</span>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">${d.name}</h3>
+        <div class="card-colors">${d.colors}</div>
+        <div class="card-actions">
+          <a class="cbtn cbtn-order" href="${MESSENGER_URL}" target="_blank" rel="noreferrer">اطلب بـ ٩٩٩ ج</a>
+          <a class="cbtn cbtn-dl" href="${d.src}" download="${d.file}" title="تحميل الصورة">حمّل</a>
+        </div>
+      </div>
+    `;
+    card.querySelector(".card-media").addEventListener("click", () => openModal(d));
+    if (revealObserver) revealObserver.observe(card); else card.classList.add("in");
+
+    if (window.matchMedia("(pointer: fine)").matches) {
+      card.addEventListener("mousemove", (e) => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width;
+        const y = (e.clientY - r.top) / r.height;
+        card.style.setProperty("--mx", `${x * 100}%`);
+        card.style.setProperty("--my", `${y * 100}%`);
+        card.style.setProperty("--ry", `${((x - 0.5) * 10).toFixed(2)}deg`);
+        card.style.setProperty("--rx", `${((0.5 - y) * 10).toFixed(2)}deg`);
+        card.style.setProperty("--ty", "-4px");
+      });
+      card.addEventListener("mouseleave", () => {
+        card.style.setProperty("--ry", "0deg");
+        card.style.setProperty("--rx", "0deg");
+        card.style.setProperty("--ty", "0px");
+      });
+    }
+    grid.appendChild(card);
+  });
+}
+
+document.getElementById("filterTabs").addEventListener("click", (e) => {
+  const btn = e.target.closest(".tab");
+  if (!btn) return;
+  document.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
+  btn.classList.add("active");
+  currentFilter = btn.dataset.filter;
+  renderGrid();
+});
+searchInput.addEventListener("input", renderGrid);
+renderGrid();
+
+// Safety net: if the reveal observer never fires (older in-app browsers), show every card.
+setTimeout(() => {
+  if (!document.querySelector(".card.in")) {
+    document.querySelectorAll(".card").forEach((c) => c.classList.add("in"));
+  }
+}, 1500);
+
+// Modal Lightbox
+const modal = document.getElementById("modal");
+const modalImg = document.getElementById("modalImg");
+const modalTitle = document.getElementById("modalTitle");
+const modalColors = document.getElementById("modalColors");
+const modalBadge = document.getElementById("modalBadge");
+const modalDl = document.getElementById("modalDl");
+const modalSrc = document.getElementById("modalSrc");
+
+function openModal(d) {
+  modalSrc.srcset = webpOf(d.src);
+  modalImg.src = d.src;
+  modalImg.alt = `هوديز كابلز ${d.name}`;
+  modalTitle.textContent = d.name;
+  modalColors.textContent = `الألوان: ${d.colors}`;
+  modalBadge.textContent = d.num ? `تصميم رقم ${d.num}` : `تصميم كلاسيك #${d.id}`;
+  modalDl.href = d.src;
+  modalDl.download = d.file;
+  modal.classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+function closeModal() {
+  modal.classList.remove("open");
+  document.body.style.overflow = "";
+}
+document.getElementById("modalClose").addEventListener("click", closeModal);
+modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+</script>
 </body>
 </html>
